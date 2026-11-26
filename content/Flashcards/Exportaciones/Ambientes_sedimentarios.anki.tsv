@@ -1,0 +1,21 @@
+#separator:Tab
+#html:true
+#tags column:3
+#columns:Front	Back	Tags
+"¿Qué es un ambiente fluvial?"	"Es un ambiente continental y deposicional donde los ríos transportan y depositan sedimentos."	"ambientes_sedimentarios ambiente_fluvial"
+"¿Qué papel cumplen los ríos en el ambiente fluvial?"	"Mueven principalmente los sedimentos hacia el mar y los lagos."	"ambientes_sedimentarios ambiente_fluvial"
+"¿Por qué el ambiente fluvial puede formar unidades litológicas distintas?"	"Porque el río transporta sedimentos por tracción, rodamiento o saltación."	"ambientes_sedimentarios ambiente_fluvial"
+"¿Qué es el depósito de canal en el ambiente fluvial?"	"Es el depósito que se encuentra en la parte más profunda del canal y es discontinuo y lenticular."	"ambientes_sedimentarios ambiente_fluvial"
+"¿Qué caracteriza a los depósitos de llanura de inundación?"	"Están en las zonas más alejadas del cauce y están formados por sedimentos finos transportados por suspensión, como limos y arcillas."	"ambientes_sedimentarios ambiente_fluvial"
+"¿Qué es un ambiente lacustre?"	"Es un sistema sedimentario continental que se desarrolla en los lagos."	"ambientes_sedimentarios ambiente_lacustre"
+"¿Qué tipos de sedimentos se acumulan en el ambiente lacustre?"	"En las orillas se acumulan gravas y arenas, mientras que en lo profundo se acumulan limos y arcillas."	"ambientes_sedimentarios ambiente_lacustre"
+"¿Cómo se reconoce un depósito lacustre?"	"Observando las características de los sedimentos y los fósiles presentes."	"ambientes_sedimentarios ambiente_lacustre"
+"¿Qué organismos pueden ayudar a diferenciar depósitos lacustres de marinos?"	"Restos de peces, gasterópodos y bivalvos de agua dulce."	"ambientes_sedimentarios ambiente_lacustre"
+"¿Qué es un ambiente eólico?"	"Es un ambiente en el que el viento actúa como agente morfológico y erosivo, movilizando sedimentos sueltos, especialmente arena, en la superficie."	"ambientes_sedimentarios ambiente_eólico"
+"¿En qué consiste la deflación en el ambiente eólico?"	"Consiste en la eliminación del material más fino, dejando un suelo más firme compuesto por rocas pesadas."	"ambientes_sedimentarios ambiente_eólico"
+"¿En qué consiste la abrasión en el ambiente eólico?"	"Es el desgaste de la superficie rocosa por el choque constante de granos de arena transportados a poca altura del suelo."	"ambientes_sedimentarios ambiente_eólico"
+"¿Qué es la saltación en el transporte eólico?"	"Es el desplazamiento de los granos de arena cerca del suelo."	"ambientes_sedimentarios ambiente_eólico"
+"¿Qué es un delta?"	"Es un ambiente sedimentario de transición que ocurre en la desembocadura de los sistemas fluviales, donde se encuentran con otros cuerpos de agua como un mar o un lago."	"ambientes_sedimentarios ambiente_deltaico"
+"¿En qué consiste la formación de un ambiente deltaico?"	"El río pierde velocidad al llegar a un cuerpo de agua estancado o con poca corriente, los sedimentos se precipitan y se acumulan, y con el tiempo el cauce principal se bloquea y se divide en canales distributarios."	"ambientes_sedimentarios ambiente_deltaico"
+"¿Qué es una llanura mareal?"	"Es un ambiente costero plano que queda cubierto por agua durante la marea alta y expuesto al aire durante la marea baja."	"ambientes_sedimentarios llanura_mareal"
+"¿Qué procesos sedimentarios ocurren en la playa?"	"Ocurren erosión por oleaje, transporte por olas y corrientes, y sedimentación por acumulación de arena."	"ambientes_sedimentarios playa"

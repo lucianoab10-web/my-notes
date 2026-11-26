@@ -1,0 +1,1175 @@
+{
+  "schemaVersion": 1,
+  "id": "deck-1795290379123-ce7y38",
+  "title": "Contenidos y Preguntas precertamen FDG3",
+  "sourcePath": "pretrash zone/Contenidos y Preguntas precertamen FDG3.md",
+  "createdAt": 1795290379123,
+  "updatedAt": 1795305455438,
+  "cards": [
+    {
+      "front": "¿Qué caracteriza a los depósitos de baja sulfidización (LS) respecto a sus fluidos y al transporte de oro?",
+      "back": "Se caracterizan por fluidos de baja salinidad, pH neutro a alcalino y temperaturas entre 200 °C y 300 °C, donde el transporte de oro está dominado por el complejo bisulfurado Au(HS)2-.",
+      "evidence": "- **Baja Sulfidización (LS):** Se caracterizan por fluidos de baja salinidad, condiciones de pH neutro a alcalino y temperaturas entre $200^\\circ\\text{C}$ y $300^\\circ\\text{C}$. El transporte de oro está dominado por el complejo bisulfurado $Au(HS)_2^-$.",
+      "tags": [
+        "Epitermales",
+        "Baja_Sulfidización"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Depósitos de baja sulfidización (LS)",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md"
+      ],
+      "notePart": "fc-1bfnylo-1syls1e",
+      "id": "fc-1bfnylo-1syls1e:compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Bajo qué condiciones ocurren los depósitos de alta sulfidización (HS) y qué complejo domina el transporte de oro?",
+      "back": "Ocurren bajo condiciones de pH fuertemente ácido (pH 1–3.5) generadas en zonas someras por condensación de gases volátiles como H2S, y el transporte de oro está dominado por el complejo neutro AuHS0.",
+      "evidence": "- **Alta Sulfidización (HS):** Ocurren bajo condiciones de pH sustancialmente más ácidos (pH 1–3.5) generados en zonas someras por condensación de gases volátiles como $H_2S$. En estos ambientes ácidos, el transporte de oro es dominado por el complejo neutro $AuHS^0$.",
+      "tags": [
+        "Epitermales",
+        "Alta_Sulfidización"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Depósitos de alta sulfidización (HS)",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md"
+      ],
+      "notePart": "fc-1jexkon-czukv7",
+      "id": "fc-1jexkon-czukv7:compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Por qué un depósito hidrotermal presenta un comportamiento espacial distal respecto a la fuente magmática?",
+      "back": "Porque el fluido hidrotermal ha cambiado su composición inicial debido a la interacción agua-roca a lo largo de su recorrido.",
+      "evidence": "*   **Comportamiento espacial:** Corresponden a depósitos distales respecto a la fuente magmática, donde el fluido ha cambiado su composición inicial por interacción agua-roca.",
+      "tags": [
+        "Hidrotermalismo",
+        "Comportamiento_espacial"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Comportamiento espacial distal",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md"
+      ],
+      "notePart": "fc-jjyzcu-19s8uqu",
+      "id": "fc-jjyzcu-19s8uqu:compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el clan de depósitos IOCG (Iron Oxide Copper Gold)?",
+      "back": "Es un clan amplio de estilos de mineralización agrupados principalmente por contener elevadas cantidades de magnetita y/o hematita especular hidrotermales como acompañantes principales de calcopirita ± bornita (y pirita).",
+      "evidence": "*   **Definición y concepto de clan:** Constituyen un \"clan amplio y mal definido\" de estilos de mineralización agrupados principalmente por contener magnetita y/o hematita especular hidrotermales en cantidades elevadas como acompañantes principales de calcopirita ± bornita (y pirita).",
+      "tags": [
+        "IOCG",
+        "Definición"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Clan de depósitos IOCG",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md"
+      ],
+      "notePart": "fc-9f1x01-1qh0at5",
+      "id": "fc-9f1x01-1qh0at5:compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuál es la firma geoquímica multielemental característica de los depósitos IOCG?",
+      "back": "Presentan una asociación elemental de Cu-Au-Co-Ni-As-Mo-U-(LREE) con presencias menores de Zn, Ag, Sb y Pb, semejante a la de algunos skarns de hierro cálcicos asociados a intrusiones dioríticas.",
+      "evidence": "*   **Firma geoquímica y multielemental:** Presentan una asociación elemental característica de Cu-Au-Co-Ni-As-Mo-U-(LREE) (elementos de tierras raras livianas), junto con presencias menores de Zn, Ag, Sb y Pb, una firma que recuerda a la de algunos skarns de hierro cálcicos asociados a intrusiones dioríticas.",
+      "tags": [
+        "IOCG",
+        "Geoquímica"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Firma geoquímica IOCG",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md"
+      ],
+      "notePart": "fc-1nz65ov-1a321t7",
+      "id": "fc-1nz65ov-1a321t7:compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué caracteriza el contenido de cuarzo y carbonatos en los depósitos IOCG?",
+      "back": "Tienden a ser relativamente pobres en cuarzo en comparación con los pórfidos cupríferos y muestran una frecuente asociación con calcita y ankerita de grano grueso.",
+      "evidence": "* **Pobreza de cuarzo y presencia de carbonatos:** Tienden a ser relativamente pobres en cuarzo (en comparación con los pórfidos cupríferos) y muestran una frecuente asociación con calcita y ankerita de grano grueso, especialmente en los subtipos ricos en hematita especular.",
+      "tags": [
+        "IOCG",
+        "Mineralogía"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Mineralogía de cuarzo y carbonatos en IOCG",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md"
+      ],
+      "notePart": "fc-44ghhg-81ojqw",
+      "id": "fc-44ghhg-81ojqw:compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuáles son los cinco estilos morfológicos en que se clasifican los depósitos IOCG?",
+      "back": "Se clasifican en vetas, brechas hidrotermales o tectónicas, mantos de reemplazo, skarns cálcicos y depósitos compuestos de gran tonelaje.",
+      "evidence": "* **Diversidad morfológica y estilos:** Se clasifican en cinco estilos principales:\n  1. Vetas (los más abundantes, de 1 a 5 km de largo y 2 a 30 m de ancho).\n  2. Brechas hidrotermales o tectónicas (pipas de brecha, mantos de brecha).\n  3. Mantos de reemplazo (estratoligados en secuencias volcánicas/volcaniclásticas).\n  4. Skarns cálcicos (con granate y diópsido).\n  5. Depósitos compuestos (que combinan varios de los estilos anteriores en sistemas de gran tonelaje, como Candelaria-Punta del Cobre, Mantoverde, Mina Justa y Raúl-Condestable)",
+      "tags": [
+        "IOCG",
+        "Morfología"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Estilos morfológicos de IOCG",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md"
+      ],
+      "notePart": "fc-f5kr3m-88bjzu",
+      "id": "fc-f5kr3m-88bjzu:compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Con qué tipo de magmatismo se relacionan los depósitos IOCG?",
+      "back": "Muestran una relación espacial, temporal y genética con plutones y diques de composición gabrodiorítica a diorítica, de carácter metaluminoso, primitivo (derivado del manto) y oxidados (serie magnetita).",
+      "evidence": "- **Filiación magmática máfica a intermedia:** Muestran una estrecha relación espacial, temporal y genética con plutones y diques de composición gabrodiorítica a diorítica, de carácter metaluminoso, primitivo (derivado del manto) y oxidados (serie magnetita).",
+      "tags": [
+        "IOCG",
+        "Petrología"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Filiación magmática de IOCG",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md"
+      ],
+      "notePart": "fc-yip8wx-u3oy4x",
+      "id": "fc-yip8wx-u3oy4x:compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo varía la zonación hidrotermal y mineralógica en un depósito IOCG desde niveles profundos hacia someros?",
+      "back": "Exhibe una zonación ascendente y saliente desde ensambles profundos de magnetita-actinolita-apatita hacia niveles someros o distales dominados por hematita especular-clorita-sericita.",
+      "evidence": "- **Zonación hidrotermal y mineralógica:** Exhiben un patrón de zonación vertical y distal ascendente y saliente desde ensambles profundos de magnetita-actinolita-apatita hacia niveles someros o distales dominados por hematita especular-clorita-sericita.",
+      "tags": [
+        "IOCG",
+        "Zonación"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Zonación hidrotermal en IOCG",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md"
+      ],
+      "notePart": "fc-p18b4r-1dbwdzx",
+      "id": "fc-p18b4r-1dbwdzx:compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuál es el origen de los fluidos hidrotermales en un depósito epitermal de alta sulfidización (HS)?",
+      "back": "Es predominantemente magmático, presentando además interacción con fluidos meteóricos.",
+      "evidence": "Origen de fluidos: dominantemente magmático, con interacción con fluidos meteóricos.",
+      "tags": [
+        "Epitermales",
+        "Alta_Sulfidización",
+        "Fluidos"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Origen de fluidos en alta sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-77ccfq-11rxmho",
+      "id": "fc-77ccfq-11rxmho:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo evoluciona el fluido hidrotermal en un depósito de baja sulfidización (LS) desde la fuente hasta la trampa de mena?",
+      "back": "Aunque proviene principalmente de una fuente magmática, el fluido cambia fuertemente por interacción agua/roca en su trayecto, sufriendo una reducción de sulfato a sulfuro (H2S).",
+      "evidence": "Origen de fluidos: dominantemente magmático, pero fluido muy cambiado por interacción agua/roca en trayecto fuente a trampa de mena. Sulfato reducido a sulfuro (H2S).",
+      "tags": [
+        "Epitermales",
+        "Baja_Sulfidización",
+        "Procesos_Hidrotermales"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Evolución de fluidos en baja sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-1wbuzz3-1w6ndrd",
+      "id": "fc-1wbuzz3-1w6ndrd:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿De dónde provienen los sulfuros y el azufre en los depósitos de alta sulfidización?",
+      "back": "Tienen un origen profundo y proceden principalmente de fuentes magmáticas.",
+      "evidence": "Origen de sulfuros y azufre: profundo, principalmente magmático.",
+      "tags": [
+        "Epitermales",
+        "Alta_Sulfidización",
+        "Génesis"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Origen del azufre en alta sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-1amnupz-13n7ka1",
+      "id": "fc-1amnupz-13n7ka1:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuál es la fuente de los sulfuros y el azufre en los depósitos de baja sulfidización?",
+      "back": "Poseen un origen profundo, derivado probablemente tanto de un aporte magmático como de una fuerte lixiviación de las rocas en profundidad.",
+      "evidence": "Origen de sulfuros y azufre: profundo, probablemente derivado de fuerte lixiviación de rocas en profundidad y magmático.",
+      "tags": [
+        "Epitermales",
+        "Baja_Sulfidización",
+        "Génesis"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Origen del azufre en baja sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-b1xoxv-1szs7x1",
+      "id": "fc-b1xoxv-1szs7x1:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué relación temporal existe entre la roca de caja y la mineralización en los depósitos de alta sulfidización?",
+      "back": "Tienen edades similares, con una diferencia temporal no mayor a los 0.5 Ma entre la roca huésped y el evento mineralizador.",
+      "evidence": "Edad de la roca de caja y mineralización: similar en ambos casos (diferencia no mayor que los 0.5 Ma).",
+      "tags": [
+        "Epitermales",
+        "Alta_Sulfidización",
+        "Geocronología"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Edad relativa en alta sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-yzgsm1-1urvj2l",
+      "id": "fc-yzgsm1-1urvj2l:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo se compara la edad de la roca de caja con la de la mineralización en depósitos de baja sulfidización?",
+      "back": "Son distintas, existiendo una diferencia temporal superior a 1 Ma entre la roca de caja y la mineralización.",
+      "evidence": "Edad de la roca de caja y mineralización: distintas (diferencia mayor a 1 Ma).",
+      "tags": [
+        "Epitermales",
+        "Baja_Sulfidización",
+        "Geocronología"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Edad relativa en baja sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-1xslk7h-tffu2j",
+      "id": "fc-1xslk7h-tffu2j:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿A qué proceso se atribuye la salinidad elevada (hasta 24% p/p NaCl eq.) en los depósitos de alta sulfidización?",
+      "back": "Se relaciona probablemente con la intensa alteración ácido-sulfato que ocurrió con anterioridad a la depositación mineral.",
+      "evidence": "Salinidad: 1 a 24% p/p NaCl eq. (probablemente relacionado a la intensa alteración ácidosulfato que precedió a la depositación).",
+      "tags": [
+        "Epitermales",
+        "Alta_Sulfidización",
+        "Fluidos"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Salinidad y alteración en alta sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-1ou5otj-1lvo565",
+      "id": "fc-1ou5otj-1lvo565:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo se caracterizan la alunita y la adularia en la alteración de un depósito de alta sulfidización?",
+      "back": "Se caracterizan por la presencia de alunita hipógena de carácter extensivo y la ausencia total de adularia.",
+      "evidence": "alunita hipógena extensiva, caolinita hipógena mayor, ausencia de adularia.",
+      "tags": [
+        "Epitermales",
+        "Alta_Sulfidización",
+        "Alteración_Hidrotermal"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Minerales de alteración en alta sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-zbrhsx-vmewiz",
+      "id": "fc-zbrhsx-vmewiz:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué presencia tienen la adularia y la alunita en la alteración hidrotermal de baja sulfidización?",
+      "back": "Presentan abundante adularia y la presencia de alunita de origen exclusivamente supérgeno.",
+      "evidence": "Alunita supérgena, caolinita ocasional, adularia abundante.",
+      "tags": [
+        "Epitermales",
+        "Baja_Sulfidización",
+        "Alteración_Hidrotermal"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Minerales de alteración en baja sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-19c8rz1-mkf865",
+      "id": "fc-19c8rz1-mkf865:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué rango de salinidad presentan los fluidos hidrotermales en depósitos de baja sulfidización?",
+      "back": "Varía entre 0 y 13% p/p NaCl eq.",
+      "evidence": "Salinidad: 0 a 13% p/p NaCl eq.",
+      "tags": [
+        "Epitermales",
+        "Baja_Sulfidización",
+        "Fluidos"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Salinidad en baja sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-1i5txja-1ourk38",
+      "id": "fc-1i5txja-1ourk38:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué proporción dimensional y geometría caracterizan a los depósitos de alta sulfidización?",
+      "back": "Presentan un tamaño relativamente pequeño y una forma equidimensional con una proporción largo/ancho de 1:1.",
+      "evidence": "Tamaño (largo/ancho): relativamente pequeño, equidimensional (1:1).",
+      "tags": [
+        "Epitermales",
+        "Alta_Sulfidización",
+        "Geometría"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Geometría en alta sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-157ekvi-oigg5i",
+      "id": "fc-157ekvi-oigg5i:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué mineralogía de mena y sulfuros caracteriza a un depósito epitermal de alta sulfidización?",
+      "back": "Está compuesta por enargita, pirita, oro nativo, electrum y sulfuros de metales base.",
+      "evidence": "Mineralogía: enargita, pirita, oro nativo, electrum y sulfuros de metales base.",
+      "tags": [
+        "Epitermales",
+        "Alta_Sulfidización",
+        "Mineralogía"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Mineralogía en alta sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-136r61o-1gu12x4",
+      "id": "fc-136r61o-1gu12x4:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué mineralogía metálica y de sulfuros caracteriza a los depósitos de baja sulfidización?",
+      "back": "Contienen argentita, tetraedrita, tennantita, oro nativo, plata nativa y sulfuros de metales base.",
+      "evidence": "Mineralogía: argentita, tetrahederita, tenantita, oro y plata nativa y sulfuros de metales base.",
+      "tags": [
+        "Epitermales",
+        "Baja_Sulfidización",
+        "Mineralogía"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Mineralogía en baja sulfidización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md"
+      ],
+      "notePart": "fc-lrdz14-y6bt3k",
+      "id": "fc-lrdz14-y6bt3k:compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un yacimiento epitermal?",
+      "back": "Es un depósito mineral formado por fluidos hidrotermales a poca profundidad y temperaturas moderadas, comúnmente asociado a la actividad volcánica.",
+      "evidence": "Depósitos minerales formados por fluidos hidrotermales a poca profundidad y temperaturas moderadas, comúnmente asociados a actividad volcánica.",
+      "tags": [
+        "Yacimientos_epitermales",
+        "Geología"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Yacimiento epitermal",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Yacimientos epitermales.md"
+      ],
+      "notePart": "fc-1f7bhos-x89cg0",
+      "id": "fc-1f7bhos-x89cg0:compartidos/second-brain/markdowns/Yacimientos epitermales.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué metales y estructuras caracterizan a los yacimientos epitermales?",
+      "back": "Suelen contener oro, plata y metales base en forma de vetas, brechas o depósitos diseminados.",
+      "evidence": "Suelen contener oro, plata y metales base en vetas, brechas o depósitos diseminados.",
+      "tags": [
+        "Yacimientos_epitermales",
+        "Geología"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Mineralización epitermal",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Yacimientos epitermales.md"
+      ],
+      "notePart": "fc-406sgr-ytxbe1",
+      "id": "fc-406sgr-ytxbe1:compartidos/second-brain/markdowns/Yacimientos epitermales.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuáles son los tipos principales de yacimientos epitermales?",
+      "back": "Los tipos principales son los yacimientos de baja sulfuración y los de alta sulfuración.",
+      "evidence": "[yacimientos de baja sulfuración] / [alta sulfuración] (tipos principales)",
+      "tags": [
+        "Yacimientos_epitermales",
+        "Geología"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Tipos de yacimientos epitermales",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Yacimientos epitermales.md"
+      ],
+      "notePart": "fc-zgn95d-3rf5up",
+      "id": "fc-zgn95d-3rf5up:compartidos/second-brain/markdowns/Yacimientos epitermales.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una apófisis en geología?",
+      "back": "Es una prolongación o protuberancia de una roca ígnea intrusiva que se extiende desde un cuerpo principal hacia la roca encajante, o bien una pequeña intrusión ramificada.",
+      "evidence": "Prolongación o protuberancia de una roca ígnea intrusiva que se extiende desde un cuerpo principal (como un batolito o un dique madre) hacia la roca encajante. En geología también se usa para designar una pequeña intrusión ramificada.",
+      "tags": [
+        "Geología",
+        "Petrología_Ígnea"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Apófisis",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Apófisis.md"
+      ],
+      "notePart": "fc-1aki0al-1ngtpah",
+      "id": "fc-1aki0al-1ngtpah:compartidos/second-brain/markdowns/Apófisis.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Hacia dónde se extiende una apófisis desde el cuerpo ígneo principal?",
+      "back": "Se extiende desde el cuerpo principal hacia la roca encajante.",
+      "evidence": "Prolongación o protuberancia de una roca ígnea intrusiva que se extiende desde un cuerpo principal (como un batolito o un dique madre) hacia la roca encajante.",
+      "tags": [
+        "Geología",
+        "Petrología_Ígnea"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Apófisis",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Apófisis.md"
+      ],
+      "notePart": "fc-173iv2m-1lsvxm2",
+      "id": "fc-173iv2m-1lsvxm2:compartidos/second-brain/markdowns/Apófisis.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué sinónimos se emplean en geología para referirse a una apófisis?",
+      "back": "Se emplean los términos protuberancia intrusiva y ramificación ígnea.",
+      "evidence": "**Sinónimos:** protuberancia intrusiva, ramificación ígnea",
+      "tags": [
+        "Geología",
+        "Terminología"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Apófisis",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Apófisis.md"
+      ],
+      "notePart": "fc-pvves-rgy79s",
+      "id": "fc-pvves-rgy79s:compartidos/second-brain/markdowns/Apófisis.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la alteración argílica?",
+      "back": "Es un proceso hidrotermal o meteórico que transforma feldespatos y minerales máficos en arcillas, típico de ambientes ácidos a moderadamente ácidos.",
+      "evidence": "Proceso hidrotermal o meteórico que transforma los feldespatos y minerales máficos en arcillas (caolinita, illita, esmectita, montmorillonita), típico de ambientes ácidos a moderadamente ácidos.",
+      "tags": [
+        "alteración_hidrotermal",
+        "geología"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "alteración argílica",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/alteración argílica.md"
+      ],
+      "notePart": "fc-ymj5c9-ta0ru9",
+      "id": "fc-ymj5c9-ta0ru9:compartidos/second-brain/markdowns/alteración argílica.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué minerales de arcilla se producen por la alteración argílica?",
+      "back": "Se producen caolinita, illita, esmectita y montmorillonita.",
+      "evidence": "Proceso hidrotermal o meteórico que transforma los feldespatos y minerales máficos en arcillas (caolinita, illita, esmectita, montmorillonita), típico de ambientes ácidos a moderadamente ácidos.",
+      "tags": [
+        "alteración_hidrotermal",
+        "mineralogía"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "productos mineralógicos de la alteración argílica",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/alteración argílica.md"
+      ],
+      "notePart": "fc-1524cro-11itfoa",
+      "id": "fc-1524cro-11itfoa:compartidos/second-brain/markdowns/alteración argílica.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Con qué otros términos se conoce la alteración argílica?",
+      "back": "Se le conoce también como argilización o alteración arcillosa.",
+      "evidence": "**Sinónimos:** argilización; alteración arcillosa",
+      "tags": [
+        "alteración_hidrotermal",
+        "terminología"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "sinónimos de alteración argílica",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/alteración argílica.md"
+      ],
+      "notePart": "fc-1j61ao9-d3j8wp",
+      "id": "fc-1j61ao9-d3j8wp:compartidos/second-brain/markdowns/alteración argílica.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué consiste la alteración propilítica?",
+      "back": "Es una alteración hidrotermal de rocas ígneas que transforma sus minerales primarios en clorita, epidota, calcita, albita y pirita, con poca o ninguna pérdida de sílice.",
+      "evidence": "Alteración hidrotermal de rocas ígneas, típicamente andesíticas o dacíticas, que transforma los minerales primarios en clorita, epidota, calcita, albita y pirita, con poca o ninguna pérdida de sílice.",
+      "tags": [
+        "geología",
+        "alteración_hidrotermal"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Alteración propilítica",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Alteración propilítica.md"
+      ],
+      "notePart": "fc-z9mces-1miqrgg",
+      "id": "fc-z9mces-1miqrgg:compartidos/second-brain/markdowns/Alteración propilítica.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué zona de los sistemas de pórfidos cupríferos es característica la alteración propilítica?",
+      "back": "Es característica de las zonas periféricas de los sistemas de pórfidos cupríferos.",
+      "evidence": "Es característica de las zonas periféricas de los sistemas de pórfidos cupríferos.",
+      "tags": [
+        "geología",
+        "pórfidos_cupríferos"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Ubicación de la alteración propilítica",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Alteración propilítica.md"
+      ],
+      "notePart": "fc-1y77ou1-1txlijb",
+      "id": "fc-1y77ou1-1txlijb:compartidos/second-brain/markdowns/Alteración propilítica.md",
+      "state": {
+        "due": 1795290379123,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un yacimiento de tipo pórfido cuprífero?",
+      "back": "Es un depósito de gran volumen de mineralización primaria de sulfuros de cobre y hierro, asociado principalmente a cuerpos intrusivos porfídicos en arcos magmáticos de márgenes continentales.",
+      "evidence": "Los depósitos del tipo pórfido cuprífero comprenden yacimientos de gran volumen de mineralización primaria de sulfuros de cobre-fierro y fierro, en general hospedados y directamente asociados a cuerpos intrusivos porfídicos, pero en ningún caso estrictamente restringidos a roca intrusiva. Estos yacimientos están asociados a arcos magmáticos de margenes continentales y a magmatismo calcoalcalino de composición intermedia.",
+      "tags": [
+        "Pórfidos_de_Cobre",
+        "Geología_de_Yacimientos"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Pórfido cuprífero",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+      ],
+      "notePart": "fc-qqmcrq-whsbra",
+      "id": "fc-qqmcrq-whsbra:compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Por qué los fluidos hidrotermales en un pórfido experimentan poca variación composicional durante su trayecto?",
+      "back": "Porque recorren distancias cortas desde su fuente magmática hasta la trampa donde se deposita la mena.",
+      "evidence": "Ocurren a distancias cortas desde su fuente magmática hasta la trampa de mena, por lo que los fluidos hidrotermales sufren poca variación composicional en su trayecto.",
+      "tags": [
+        "Pórfidos_de_Cobre",
+        "Fluidos_Hidrotermales"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Transporte de fluido hidrotermal",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+      ],
+      "notePart": "fc-i2mir9-b4nq39",
+      "id": "fc-i2mir9-b4nq39:compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿De qué formas se presenta la mineralización en los depósitos de pórfido cuprífero?",
+      "back": "Ocurre de forma diseminada, en vetillas y enjambres de vetillas (stockwork), en columnas de brecha y como rellenos.",
+      "evidence": "La mineralización ocurre en forma diseminada, en vetillas y enjambres de vetillas (stockwork), en columnas de brecha y también como rellenos.",
+      "tags": [
+        "Pórfidos_de_Cobre",
+        "Mineralización"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Formas de mineralización",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+      ],
+      "notePart": "fc-dbob2e-1sec6kc",
+      "id": "fc-dbob2e-1sec6kc:compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué geometría presentan los yacimientos de pórfido cuprífero en una sección vertical?",
+      "back": "Presentan una forma tubular o de embudo (muela), con sus ejes dispuestos de manera casi vertical.",
+      "evidence": "En secciones verticales estos yacimientos tienen forma tubular o de embudo (muela), con ejes casi verticales.",
+      "tags": [
+        "Pórfidos_de_Cobre",
+        "Geometría"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Geometría vertical",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+      ],
+      "notePart": "fc-43lea1-am4cs3",
+      "id": "fc-43lea1-am4cs3:compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué concentración mínima de metales base requiere el fluido en un pórfido para un transporte y depositación efectivos?",
+      "back": "Requiere una concentración mínima aproximada de 10 ppm de metales base en el fluido.",
+      "evidence": "Requieren un mínimo aproximado de 10 ppm de metales base en el fluido para un transporte y depositación efectivos.",
+      "tags": [
+        "Pórfidos_de_Cobre",
+        "Geoquímica_de_Fluidos"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "Concentración mínima de metales",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+      ],
+      "notePart": "fc-10jygkr-1sjkbbz",
+      "id": "fc-10jygkr-1sjkbbz:compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué son los skarns?",
+      "back": "Se generan por la interacción y reacción de fluidos acídicos ricos en metales con rocas carbonatadas (calizas o dolomitas).",
+      "evidence": "*   **Mecanismo de formación:** Se generan por la interacción y reacción de fluidos acídicos ricos en metales con rocas carbonatadas (calizas o dolomitas).",
+      "tags": [
+        "skarn",
+        "alteración",
+        "definición"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "skarn",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+      ],
+      "notePart": "fc-yhszis-1x8of72",
+      "id": "fc-yhszis-1x8of72:compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué minerales de alteración se forman en calizas dentro de un skarn?",
+      "back": "En calizas se forman granates (andradita, grosularita), wollastonita, epidota, diópsido, idocrasa, clorita y actinolita.",
+      "evidence": "*   **Mineralogía de alteración:** En calizas se forman granates (andradita, grosularita), wollastonita, epidota, diópsido, idocrasa, clorita y actinolita.",
+      "tags": [
+        "skarn",
+        "mineralogía",
+        "calizas"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "mineralogía de alteración en calizas",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+      ],
+      "notePart": "fc-j8wwhq-j92sp2",
+      "id": "fc-j8wwhq-j92sp2:compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué minerales de alteración se forman en dolomitas dentro de un skarn?",
+      "back": "En dolomitas se forman forsterita, serpentinita, talco, tremolita y clorita.",
+      "evidence": "*   **Mineralogía de alteración:** En calizas se forman granates (andradita, grosularita), wollastonita, epidota, diópsido, idocrasa, clorita y actinolita. En dolomitas se forman forsterita, serpentinita, talco, tremolita y clorita.",
+      "tags": [
+        "skarn",
+        "mineralogía",
+        "dolomitas"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "mineralogía de alteración en dolomitas",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+      ],
+      "notePart": "fc-1alj24k-1fdpmpm",
+      "id": "fc-1alj24k-1fdpmpm:compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué ocurre cuando los carbonatos reaccionan en un skarn?",
+      "back": "La disolución de carbonatos consume H+, eleva el pH y provoca la precipitación secuencial de sulfuros.",
+      "evidence": "*   **Zonación y precipitación:** La disolución de carbonatos consume $H^+$, elevando el pH y provocando la precipitación secuencial de sulfuros.",
+      "tags": [
+        "skarn",
+        "pH",
+        "precipitación"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "reacción ácido-carbonato en skarn",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+      ],
+      "notePart": "fc-21z4jw-hy1o9e",
+      "id": "fc-21z4jw-hy1o9e:compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué cantidad mínima de metales base requiere un skarn?",
+      "back": "Requiere una concentración mínima de 10 ppm de metales base en el fluido.",
+      "evidence": "*   **Concentración mínima:** Requieren una concentración mínima de 10 ppm de metales base en el fluido.",
+      "tags": [
+        "skarn",
+        "metales_base",
+        "concentración_mínima"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "concentración mínima en skarn",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+      ],
+      "notePart": "fc-51u0ju-vs68xs",
+      "id": "fc-51u0ju-vs68xs:compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md",
+      "state": {
+        "due": 1795305455432,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    }
+  ],
+  "gaps": [
+    "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md · Definición y características de una alteración propilítica (mencionada en las preguntas guía pero ausente en la fuente)",
+    "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md · Explicación geotectónica/geoquímica sobre la presencia de wolframio en el codo Perú-Bolivia y su ausencia en el norte de Chile (solicitada en la guía)",
+    "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md · Mecanismo causal detallado entre ambientes extensionales y el ascenso de magmas dioríticos poco diferenciados",
+    "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md · Definición general de sistema o depósito epitermal",
+    "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md · Explicación del concepto de sulfidización (fugacidad de azufre y estado de oxidación)",
+    "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md · Concepto y características de la alteración propilítica (mencionada en la guía de estudio)",
+    "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md · Explicación sobre la presencia/ausencia de wolframio entre el norte de Chile y el codo Perú-Bolivia (mencionada en la guía de estudio)",
+    "compartidos/second-brain/markdowns/Yacimientos epitermales.md · Definición del concepto de fluido hidrotermal",
+    "compartidos/second-brain/markdowns/Yacimientos epitermales.md · Características fisicoquímicas y mecanismos de formación de los yacimientos de baja y alta sulfuración",
+    "compartidos/second-brain/markdowns/Yacimientos epitermales.md · Definición y características de la alteración propilítica",
+    "compartidos/second-brain/markdowns/Apófisis.md · Causa de la distribución de wolframio entre el norte de Chile y el codo Perú-Bolivia",
+    "compartidos/second-brain/markdowns/Apófisis.md · Definición y características de la alteración propilítica",
+    "compartidos/second-brain/markdowns/Apófisis.md · Mecanismo de relación entre ambientes extensivos y magmas o rocas dioríticas",
+    "compartidos/second-brain/markdowns/alteración argílica.md · Definición y composición de los feldespatos",
+    "compartidos/second-brain/markdowns/alteración argílica.md · Definición de los minerales máficos",
+    "compartidos/second-brain/markdowns/alteración argílica.md · Diferencias entre los distintos tipos de arcillas (caolinita, illita, esmectita, montmorillonita)",
+    "compartidos/second-brain/markdowns/Alteración propilítica.md · Definición general de alteración hidrotermal",
+    "compartidos/second-brain/markdowns/Alteración propilítica.md · Definición y características de un sistema de pórfido cuprífero",
+    "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md · Definición y concepto de alteración propilítica",
+    "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md · Definición de intrusión porfídica o textura porfídica",
+    "compartidos/second-brain/markdowns/Solución hidrotermal.md · No se obtuvieron tarjetas con una cita verificable de esta nota.",
+    "compartidos/second-brain/markdowns/Yacimientos hidrotermales.md · Qué es una roca huésped"
+  ],
+  "contextPaths": [
+    "compartidos/notas-y-apuntes/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS-notas.md",
+    "Reviews/Richards 2022_sintesis_características-genéticas-de-los-sistema.md",
+    "Reviews/Iron oxide-copper-gold deposits an Andean view_sintesis_principales-características-de-los-iocg.md",
+    "Reviews/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS_sintesis_extraer-las-generalidades-de-los-depósit.md"
+  ],
+  "motherRevisions": [
+    {
+      "path": "compartidos/second-brain/markdowns/IOCG (Iron Oxide Copper Gold).md",
+      "revision": 0
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Epitermales de Alta Sulfidización (HS) y Baja Sulfidización (LS).md",
+      "revision": 0
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Yacimientos epitermales.md",
+      "revision": 0
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Apófisis.md",
+      "revision": 0
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/alteración argílica.md",
+      "revision": 0
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Alteración propilítica.md",
+      "revision": 0
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md",
+      "revision": 1795305051724
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md",
+      "revision": 1795305418383
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Solución hidrotermal.md",
+      "revision": 1795305423737
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Yacimientos hidrotermales.md",
+      "revision": 1795305431400
+    }
+  ]
+}

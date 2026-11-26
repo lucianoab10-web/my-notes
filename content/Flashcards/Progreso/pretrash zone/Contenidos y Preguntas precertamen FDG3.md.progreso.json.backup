@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "motherPath": "pretrash zone/Contenidos y Preguntas precertamen FDG3.md",
+  "version": 1795305431400,
+  "notes": [
+    {
+      "path": "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md",
+      "cards": [
+        {
+          "front": "¿Qué es un yacimiento de tipo pórfido cuprífero?",
+          "back": "Es un depósito de gran volumen de mineralización primaria de sulfuros de cobre y hierro, asociado principalmente a cuerpos intrusivos porfídicos en arcos magmáticos de márgenes continentales.",
+          "evidence": "Los depósitos del tipo pórfido cuprífero comprenden yacimientos de gran volumen de mineralización primaria de sulfuros de cobre-fierro y fierro, en general hospedados y directamente asociados a cuerpos intrusivos porfídicos, pero en ningún caso estrictamente restringidos a roca intrusiva. Estos yacimientos están asociados a arcos magmáticos de margenes continentales y a magmatismo calcoalcalino de composición intermedia.",
+          "tags": [
+            "Pórfidos_de_Cobre",
+            "Geología_de_Yacimientos"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "Pórfido cuprífero",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+          ],
+          "notePart": "fc-qqmcrq-whsbra"
+        },
+        {
+          "front": "¿Por qué los fluidos hidrotermales en un pórfido experimentan poca variación composicional durante su trayecto?",
+          "back": "Porque recorren distancias cortas desde su fuente magmática hasta la trampa donde se deposita la mena.",
+          "evidence": "Ocurren a distancias cortas desde su fuente magmática hasta la trampa de mena, por lo que los fluidos hidrotermales sufren poca variación composicional en su trayecto.",
+          "tags": [
+            "Pórfidos_de_Cobre",
+            "Fluidos_Hidrotermales"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "Transporte de fluido hidrotermal",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+          ],
+          "notePart": "fc-i2mir9-b4nq39"
+        },
+        {
+          "front": "¿De qué formas se presenta la mineralización en los depósitos de pórfido cuprífero?",
+          "back": "Ocurre de forma diseminada, en vetillas y enjambres de vetillas (stockwork), en columnas de brecha y como rellenos.",
+          "evidence": "La mineralización ocurre en forma diseminada, en vetillas y enjambres de vetillas (stockwork), en columnas de brecha y también como rellenos.",
+          "tags": [
+            "Pórfidos_de_Cobre",
+            "Mineralización"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Formas de mineralización",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+          ],
+          "notePart": "fc-dbob2e-1sec6kc"
+        },
+        {
+          "front": "¿Qué geometría presentan los yacimientos de pórfido cuprífero en una sección vertical?",
+          "back": "Presentan una forma tubular o de embudo (muela), con sus ejes dispuestos de manera casi vertical.",
+          "evidence": "En secciones verticales estos yacimientos tienen forma tubular o de embudo (muela), con ejes casi verticales.",
+          "tags": [
+            "Pórfidos_de_Cobre",
+            "Geometría"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Geometría vertical",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+          ],
+          "notePart": "fc-43lea1-am4cs3"
+        },
+        {
+          "front": "¿Qué concentración mínima de metales base requiere el fluido en un pórfido para un transporte y depositación efectivos?",
+          "back": "Requiere una concentración mínima aproximada de 10 ppm de metales base en el fluido.",
+          "evidence": "Requieren un mínimo aproximado de 10 ppm de metales base en el fluido para un transporte y depositación efectivos.",
+          "tags": [
+            "Pórfidos_de_Cobre",
+            "Geoquímica_de_Fluidos"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Concentración mínima de metales",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md"
+          ],
+          "notePart": "fc-10jygkr-1sjkbbz"
+        }
+      ],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md · Definición y concepto de alteración propilítica",
+        "compartidos/second-brain/markdowns/Pórfidos de Cobre (Sistemas Porfídicos -- Tipo-Pórfido).md · Definición de intrusión porfídica o textura porfídica"
+      ],
+      "contextPaths": [
+        "compartidos/notas-y-apuntes/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS-notas.md",
+        "Reviews/Richards 2022_sintesis_características-genéticas-de-los-sistema.md",
+        "Reviews/Iron oxide-copper-gold deposits an Andean view_sintesis_principales-características-de-los-iocg.md",
+        "Reviews/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS_sintesis_extraer-las-generalidades-de-los-depósit.md"
+      ],
+      "revision": 1795305051724
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md",
+      "cards": [
+        {
+          "front": "¿Qué son los skarns?",
+          "back": "Se generan por la interacción y reacción de fluidos acídicos ricos en metales con rocas carbonatadas (calizas o dolomitas).",
+          "evidence": "*   **Mecanismo de formación:** Se generan por la interacción y reacción de fluidos acídicos ricos en metales con rocas carbonatadas (calizas o dolomitas).",
+          "tags": [
+            "skarn",
+            "alteración",
+            "definición"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "skarn",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+          ],
+          "notePart": "fc-yhszis-1x8of72"
+        },
+        {
+          "front": "¿Qué minerales de alteración se forman en calizas dentro de un skarn?",
+          "back": "En calizas se forman granates (andradita, grosularita), wollastonita, epidota, diópsido, idocrasa, clorita y actinolita.",
+          "evidence": "*   **Mineralogía de alteración:** En calizas se forman granates (andradita, grosularita), wollastonita, epidota, diópsido, idocrasa, clorita y actinolita.",
+          "tags": [
+            "skarn",
+            "mineralogía",
+            "calizas"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "mineralogía de alteración en calizas",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+          ],
+          "notePart": "fc-j8wwhq-j92sp2"
+        },
+        {
+          "front": "¿Qué minerales de alteración se forman en dolomitas dentro de un skarn?",
+          "back": "En dolomitas se forman forsterita, serpentinita, talco, tremolita y clorita.",
+          "evidence": "*   **Mineralogía de alteración:** En calizas se forman granates (andradita, grosularita), wollastonita, epidota, diópsido, idocrasa, clorita y actinolita. En dolomitas se forman forsterita, serpentinita, talco, tremolita y clorita.",
+          "tags": [
+            "skarn",
+            "mineralogía",
+            "dolomitas"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "mineralogía de alteración en dolomitas",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+          ],
+          "notePart": "fc-1alj24k-1fdpmpm"
+        },
+        {
+          "front": "¿Qué ocurre cuando los carbonatos reaccionan en un skarn?",
+          "back": "La disolución de carbonatos consume H+, eleva el pH y provoca la precipitación secuencial de sulfuros.",
+          "evidence": "*   **Zonación y precipitación:** La disolución de carbonatos consume $H^+$, elevando el pH y provocando la precipitación secuencial de sulfuros.",
+          "tags": [
+            "skarn",
+            "pH",
+            "precipitación"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "reacción ácido-carbonato en skarn",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+          ],
+          "notePart": "fc-21z4jw-hy1o9e"
+        },
+        {
+          "front": "¿Qué cantidad mínima de metales base requiere un skarn?",
+          "back": "Requiere una concentración mínima de 10 ppm de metales base en el fluido.",
+          "evidence": "*   **Concentración mínima:** Requieren una concentración mínima de 10 ppm de metales base en el fluido.",
+          "tags": [
+            "skarn",
+            "metales_base",
+            "concentración_mínima"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "concentración mínima en skarn",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Skarn (Alteración Calcosilicatada y Yacimientos de Reemplazo).md"
+          ],
+          "notePart": "fc-51u0ju-vs68xs"
+        }
+      ],
+      "gaps": [],
+      "contextPaths": [
+        "compartidos/notas-y-apuntes/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS-notas.md",
+        "Reviews/Richards 2022_sintesis_características-genéticas-de-los-sistema.md",
+        "Reviews/Iron oxide-copper-gold deposits an Andean view_sintesis_principales-características-de-los-iocg.md",
+        "Reviews/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS_sintesis_extraer-las-generalidades-de-los-depósit.md"
+      ],
+      "revision": 1795305418383
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Solución hidrotermal.md",
+      "cards": [],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Solución hidrotermal.md · No se obtuvieron tarjetas con una cita verificable de esta nota."
+      ],
+      "contextPaths": [
+        "compartidos/notas-y-apuntes/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS-notas.md",
+        "Reviews/Richards 2022_sintesis_características-genéticas-de-los-sistema.md",
+        "Reviews/Iron oxide-copper-gold deposits an Andean view_sintesis_principales-características-de-los-iocg.md",
+        "Reviews/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS_sintesis_extraer-las-generalidades-de-los-depósit.md"
+      ],
+      "revision": 1795305423737
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Yacimientos hidrotermales.md",
+      "cards": [],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Yacimientos hidrotermales.md · Qué es una roca huésped"
+      ],
+      "contextPaths": [
+        "compartidos/notas-y-apuntes/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS-notas.md",
+        "Reviews/Richards 2022_sintesis_características-genéticas-de-los-sistema.md",
+        "Reviews/Iron oxide-copper-gold deposits an Andean view_sintesis_principales-características-de-los-iocg.md",
+        "Reviews/HIDROTERMALISMO Y MODELOS DE YACIMIENTOS_sintesis_extraer-las-generalidades-de-los-depósit.md"
+      ],
+      "revision": 1795305431400
+    }
+  ]
+}

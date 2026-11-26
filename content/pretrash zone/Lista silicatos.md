@@ -29,7 +29,7 @@ tags:
 8. [x] [[Kyonita-Distena-Cianita]]]
 9. [x] [[Sillimanita]]
 - Sorosilicatos
-1. [x] [[Vesubianita]]
+1. [x] [[Vesuvianita]]
 2. [x] [[Epidota]]
 3. [x] [[Zoisita]]
 - Ciclosilicatos

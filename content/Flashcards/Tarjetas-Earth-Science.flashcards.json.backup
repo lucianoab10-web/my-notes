@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "id": "deck-1795395845501-1e0ked",
+  "title": "Tarjetas-Earth-Science",
+  "sourcePath": "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md",
+  "createdAt": 1795395845501,
+  "updatedAt": 1795395845501,
+  "cards": [
+    {
+      "front": "¿Cómo se compara el espesor de la corteza continental con el de la oceánica?",
+      "back": "La corteza continental es, en general, más gruesa. (Pág. 191.)",
+      "evidence": "Pregunta: ¿Cómo se compara el espesor de la corteza continental con el de la oceánica?\nRespuesta: La corteza continental es, en general, más gruesa. (Pág. 191.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1reiaoc-1y1adm0",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué diferencia de composición destaca el texto entre la corteza continental y la oceánica?",
+      "back": "Las rocas de la corteza continental tienen, en conjunto, mayor contenido de sílice. (Pág. 191.)",
+      "evidence": "Pregunta: ¿Qué diferencia de composición destaca el texto entre la corteza continental y la oceánica?\nRespuesta: Las rocas de la corteza continental tienen, en conjunto, mayor contenido de sílice. (Pág. 191.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-lqbqd7-1hbei4t",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la isostasia?",
+      "back": "Es el equilibrio gravitacional de la corteza, relativamente poco densa, sobre el manto más denso. (Págs. 223 y 226.)",
+      "evidence": "Pregunta: ¿Qué es la isostasia?\nRespuesta: Es el equilibrio gravitacional de la corteza, relativamente poco densa, sobre el manto más denso. (Págs. 223 y 226.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1pmm1ev-1omra8b",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la raíz cortical de una cordillera?",
+      "back": "La porción engrosada de corteza que se prolonga en profundidad bajo la cordillera. (Pág. 226.)",
+      "evidence": "Pregunta: ¿Qué es la raíz cortical de una cordillera?\nRespuesta: La porción engrosada de corteza que se prolonga en profundidad bajo la cordillera. (Pág. 226.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1ab4x1n-75im0t",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué movimiento caracteriza un límite convergente?",
+      "back": "Dos placas se aproximan entre sí. (Pág. 191.)",
+      "evidence": "Pregunta: ¿Qué movimiento caracteriza un límite convergente?\nRespuesta: Dos placas se aproximan entre sí. (Pág. 191.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-13glg5c-1emvr16",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué movimiento caracteriza un límite divergente?",
+      "back": "Dos placas se separan entre sí. (Pág. 203.)",
+      "evidence": "Pregunta: ¿Qué movimiento caracteriza un límite divergente?\nRespuesta: Dos placas se separan entre sí. (Pág. 203.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1hb2hj8-17hzdc4",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué movimiento acomoda un límite transformante?",
+      "back": "El deslizamiento lateral entre dos placas. (Págs. 203 y 212.)",
+      "evidence": "Pregunta: ¿Qué movimiento acomoda un límite transformante?\nRespuesta: El deslizamiento lateral entre dos placas. (Págs. 203 y 212.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-xbqrjb-1aedxw1",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Dónde está el tramo transformante activo en el esquema de la dorsal mesoatlántica?",
+      "back": "Entre los dos centros de expansión desplazados lateralmente. (Pág. 107, figura.)",
+      "evidence": "Pregunta: ¿Dónde está el tramo transformante activo en el esquema de la dorsal mesoatlántica?\nRespuesta: Entre los dos centros de expansión desplazados lateralmente. (Pág. 107, figura.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-4651mw-hgimic",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué designa «margen continental» en el pasaje sobre formación de montañas?",
+      "back": "El borde de un continente, donde pudieron acumularse sedimentos antes de la colisión. (Pág. 215.)",
+      "evidence": "Pregunta: ¿Qué designa «margen continental» en el pasaje sobre formación de montañas?\nRespuesta: El borde de un continente, donde pudieron acumularse sedimentos antes de la colisión. (Pág. 215.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-uaing7-10y9nyj",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué consiste la subducción oceánica?",
+      "back": "Una porción de litosfera oceánica se hunde bajo otra placa y desciende al manto. (Págs. 189 y 191.)",
+      "evidence": "Pregunta: ¿En qué consiste la subducción oceánica?\nRespuesta: Una porción de litosfera oceánica se hunde bajo otra placa y desciende al manto. (Págs. 189 y 191.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-z8n2px-eybjx7",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿De dónde procede el agua que favorece la fusión por encima de una placa en subducción?",
+      "back": "De la corteza oceánica hidratada que desciende y de los sedimentos que la cubren. (Págs. 189 y 191.)",
+      "evidence": "Pregunta: ¿De dónde procede el agua que favorece la fusión por encima de una placa en subducción?\nRespuesta: De la corteza oceánica hidratada que desciende y de los sedimentos que la cubren. (Págs. 189 y 191.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-12kkeyk-1x2bd50",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué roca experimenta fusión parcial en la cuña de manto sobre una placa en subducción?",
+      "back": "La peridotita del manto caliente, al recibir fluidos liberados por la placa descendente. (Pág. 189.)",
+      "evidence": "Pregunta: ¿Qué roca experimenta fusión parcial en la cuña de manto sobre una placa en subducción?\nRespuesta: La peridotita del manto caliente, al recibir fluidos liberados por la placa descendente. (Pág. 189.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-12acqos-zcp036",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué contexto se forma un arco volcánico continental?",
+      "back": "Donde la litosfera oceánica subduce bajo litosfera continental. (Pág. 191.)",
+      "evidence": "Pregunta: ¿En qué contexto se forma un arco volcánico continental?\nRespuesta: Donde la litosfera oceánica subduce bajo litosfera continental. (Pág. 191.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1x6mwid-1azsiil",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un arco de islas volcánicas?",
+      "back": "Un arco volcánico que crece en el océano y cuyos edificios emergen por encima del nivel del mar. (Pág. 191.)",
+      "evidence": "Pregunta: ¿Qué es un arco de islas volcánicas?\nRespuesta: Un arco volcánico que crece en el océano y cuyos edificios emergen por encima del nivel del mar. (Pág. 191.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1klmaqq-1101fre",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué patrón de distribución de volcanes muestra el mapa del Cinturón de Fuego?",
+      "back": "Una franja de volcanes que bordea gran parte del océano Pacífico. (Pág. 191, mapa.)",
+      "evidence": "Pregunta: ¿Qué patrón de distribución de volcanes muestra el mapa del Cinturón de Fuego?\nRespuesta: Una franja de volcanes que bordea gran parte del océano Pacífico. (Pág. 191, mapa.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-ij0xkq-1ewmyzg",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué significa orogénesis en este libro?",
+      "back": "El conjunto de procesos que producen un cinturón montañoso. (Pág. 215.)",
+      "evidence": "Pregunta: ¿Qué significa orogénesis en este libro?\nRespuesta: El conjunto de procesos que producen un cinturón montañoso. (Pág. 215.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-g0zftl-15bq4kd",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué significa una orogenia en la terminología del pasaje?",
+      "back": "Un episodio de formación de montañas. (Pág. 215.)",
+      "evidence": "Pregunta: ¿Qué significa una orogenia en la terminología del pasaje?\nRespuesta: Un episodio de formación de montañas. (Pág. 215.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-10kk5kg-a25yz4",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo puede el cierre de una cuenca oceánica dar lugar a una cordillera de colisión?",
+      "back": "El cierre aproxima las masas continentales hasta que colisionan y se acorta y engrosa la corteza. (Págs. 203 y 215.)",
+      "evidence": "Pregunta: ¿Cómo puede el cierre de una cuenca oceánica dar lugar a una cordillera de colisión?\nRespuesta: El cierre aproxima las masas continentales hasta que colisionan y se acorta y engrosa la corteza. (Págs. 203 y 215.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-29voac-5vr7yc",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué estructuras constituyen signos visibles de acortamiento en una cordillera de colisión?",
+      "back": "Los pliegues y cabalgamientos que afectan a las rocas de la cordillera. (Pág. 215.)",
+      "evidence": "Pregunta: ¿Qué estructuras constituyen signos visibles de acortamiento en una cordillera de colisión?\nRespuesta: Los pliegues y cabalgamientos que afectan a las rocas de la cordillera. (Pág. 215.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-14ue7u1-11uega3",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué magnitud expresa el esfuerzo (*stress*) en una roca?",
+      "back": "La fuerza que actúa por unidad de área. (Pág. 203.)",
+      "evidence": "Pregunta: ¿Qué magnitud expresa el esfuerzo (*stress*) en una roca?\nRespuesta: La fuerza que actúa por unidad de área. (Pág. 203.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-77jo4u-70cclg",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué hace que un esfuerzo sea diferencial?",
+      "back": "Su intensidad varía según la dirección considerada. (Pág. 203.)",
+      "evidence": "Pregunta: ¿Qué hace que un esfuerzo sea diferencial?\nRespuesta: Su intensidad varía según la dirección considerada. (Pág. 203.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1s3cm1w-f5bhoa",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo actúa la presión de confinamiento sobre un cuerpo rocoso?",
+      "back": "Lo comprime desde todas las direcciones con la misma intensidad. (Págs. 203–204.)",
+      "evidence": "Pregunta: ¿Cómo actúa la presión de confinamiento sobre un cuerpo rocoso?\nRespuesta: Lo comprime desde todas las direcciones con la misma intensidad. (Págs. 203–204.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-96t8v5-2pekd3",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué describe *strain* en el subrayado?",
+      "back": "El cambio de forma o distorsión que experimenta la roca en respuesta al esfuerzo. (Pág. 203.)",
+      "evidence": "Pregunta: ¿Qué describe *strain* en el subrayado?\nRespuesta: El cambio de forma o distorsión que experimenta la roca en respuesta al esfuerzo. (Pág. 203.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-14xkwxr-1jg4dhl",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué cambio geométrico suele producir la compresión horizontal en la corteza?",
+      "back": "La corteza se acorta horizontalmente y se engrosa verticalmente. (Pág. 203.)",
+      "evidence": "Pregunta: ¿Qué cambio geométrico suele producir la compresión horizontal en la corteza?\nRespuesta: La corteza se acorta horizontalmente y se engrosa verticalmente. (Pág. 203.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-8i2tew-16h2nf0",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué cambio geométrico acompaña a la extensión horizontal de la corteza?",
+      "back": "La corteza se alarga horizontalmente y se adelgaza. (Págs. 203 y 210.)",
+      "evidence": "Pregunta: ¿Qué cambio geométrico acompaña a la extensión horizontal de la corteza?\nRespuesta: La corteza se alarga horizontalmente y se adelgaza. (Págs. 203 y 210.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1b79y58-1nidgpk",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué consiste la cizalla en un cuerpo rocoso?",
+      "back": "Una parte del cuerpo se desliza respecto de la parte adyacente. (Pág. 203.)",
+      "evidence": "Pregunta: ¿En qué consiste la cizalla en un cuerpo rocoso?\nRespuesta: Una parte del cuerpo se desliza respecto de la parte adyacente. (Pág. 203.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1va3obt-6vb447",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué sucede al retirar el esfuerzo si la deformación fue elástica?",
+      "back": "La roca recupera su configuración inicial. (Pág. 203.)",
+      "evidence": "Pregunta: ¿Qué sucede al retirar el esfuerzo si la deformación fue elástica?\nRespuesta: La roca recupera su configuración inicial. (Pág. 203.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1m8o3z8-12yzvf2",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo se reconoce una respuesta frágil de la roca?",
+      "back": "La roca se fractura cuando el esfuerzo supera su resistencia. (Págs. 203–204.)",
+      "evidence": "Pregunta: ¿Cómo se reconoce una respuesta frágil de la roca?\nRespuesta: La roca se fractura cuando el esfuerzo supera su resistencia. (Págs. 203–204.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-dyiwvz-gp7fl9",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué consiste la deformación dúctil?",
+      "back": "La roca cambia de forma de manera permanente mientras permanece en estado sólido. (Págs. 203–204.)",
+      "evidence": "Pregunta: ¿En qué consiste la deformación dúctil?\nRespuesta: La roca cambia de forma de manera permanente mientras permanece en estado sólido. (Págs. 203–204.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1e0j1i2-1q3spbu",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Por qué una temperatura elevada favorece la deformación dúctil?",
+      "back": "La roca se aproxima a su temperatura de fusión, se debilita y cambia de forma con mayor facilidad. (Pág. 204.)",
+      "evidence": "Pregunta: ¿Por qué una temperatura elevada favorece la deformación dúctil?\nRespuesta: La roca se aproxima a su temperatura de fusión, se debilita y cambia de forma con mayor facilidad. (Pág. 204.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-eskqdx-1xlbccp",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo afecta una presión de confinamiento elevada a la fracturación de una roca?",
+      "back": "Dificulta la rotura y reduce la tendencia al comportamiento frágil. (Pág. 204.)",
+      "evidence": "Pregunta: ¿Cómo afecta una presión de confinamiento elevada a la fracturación de una roca?\nRespuesta: Dificulta la rotura y reduce la tendencia al comportamiento frágil. (Pág. 204.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-pnp2mf-bjbnyh",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un pliegue geológico?",
+      "back": "Una curvatura permanente de superficies inicialmente planares, como los estratos sedimentarios. (Pág. 205.)",
+      "evidence": "Pregunta: ¿Qué es un pliegue geológico?\nRespuesta: Una curvatura permanente de superficies inicialmente planares, como los estratos sedimentarios. (Pág. 205.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1majubf-e6rat",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué edad relativa tienen los estratos del núcleo de un anticlinal?",
+      "back": "Son los más antiguos del pliegue. (Pág. 205.)",
+      "evidence": "Pregunta: ¿Qué edad relativa tienen los estratos del núcleo de un anticlinal?\nRespuesta: Son los más antiguos del pliegue. (Pág. 205.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1o9j69c-11cxz0u",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué edad relativa tienen los estratos del núcleo de un sinclinal?",
+      "back": "Son los más jóvenes del pliegue. (Pág. 205.)",
+      "evidence": "Pregunta: ¿Qué edad relativa tienen los estratos del núcleo de un sinclinal?\nRespuesta: Son los más jóvenes del pliegue. (Pág. 205.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1vadrsi-1hbbapm",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué rasgo distingue una falla de una diaclasa?",
+      "back": "En la falla hay desplazamiento relativo a través de la fractura. En la diaclasa no se aprecia ese desplazamiento. (Pág. 209.)",
+      "evidence": "Pregunta: ¿Qué rasgo distingue una falla de una diaclasa?\nRespuesta: En la falla hay desplazamiento relativo a través de la fractura. En la diaclasa no se aprecia ese desplazamiento. (Pág. 209.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-hxm07y-1m7rmcg",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué esfuerzo origina muchas diaclasas en la corteza superficial?",
+      "back": "La tensión, que estira la capa hasta que se fractura de manera frágil. (Pág. 212.)",
+      "evidence": "Pregunta: ¿Qué esfuerzo origina muchas diaclasas en la corteza superficial?\nRespuesta: La tensión, que estira la capa hasta que se fractura de manera frágil. (Pág. 212.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1ld0i8p-1b7nyod",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué efecto pueden tener las diaclasas sobre la meteorización?",
+      "back": "Facilitan la penetración del agua en el macizo rocoso. (Pág. 242.)",
+      "evidence": "Pregunta: ¿Qué efecto pueden tener las diaclasas sobre la meteorización?\nRespuesta: Facilitan la penetración del agua en el macizo rocoso. (Pág. 242.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1n0j0ob-1oekkut",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo se identifica el bloque de techo en una falla inclinada?",
+      "back": "Es el bloque situado por encima del plano de falla. (Pág. 209.)",
+      "evidence": "Pregunta: ¿Cómo se identifica el bloque de techo en una falla inclinada?\nRespuesta: Es el bloque situado por encima del plano de falla. (Pág. 209.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-682394-1d36hnq",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo se identifica el bloque de muro en una falla inclinada?",
+      "back": "Es el bloque situado por debajo del plano de falla. (Pág. 209.)",
+      "evidence": "Pregunta: ¿Cómo se identifica el bloque de muro en una falla inclinada?\nRespuesta: Es el bloque situado por debajo del plano de falla. (Pág. 209.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1pif7x8-mnls5c",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué movimiento del bloque de techo identifica una falla normal?",
+      "back": "El techo desciende respecto del muro. (Pág. 210.)",
+      "evidence": "Pregunta: ¿Qué movimiento del bloque de techo identifica una falla normal?\nRespuesta: El techo desciende respecto del muro. (Pág. 210.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-4wzlok-1wjb3fi",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué movimiento del bloque de techo identifica una falla inversa?",
+      "back": "El techo asciende respecto del muro. (Pág. 211.)",
+      "evidence": "Pregunta: ¿Qué movimiento del bloque de techo identifica una falla inversa?\nRespuesta: El techo asciende respecto del muro. (Pág. 211.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-a0n6rs-jokefw",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué rasgo permite clasificar una falla inversa como cabalgamiento según el libro?",
+      "back": "El plano de la falla inversa buza menos de 45°. (Págs. 211–212.)",
+      "evidence": "Pregunta: ¿Qué rasgo permite clasificar una falla inversa como cabalgamiento según el libro?\nRespuesta: El plano de la falla inversa buza menos de 45°. (Págs. 211–212.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-zqjsxz-1pwi6un",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué dirección de desplazamiento predomina en una falla de rumbo?",
+      "back": "El movimiento es horizontal y paralelo al rumbo del plano de falla. (Pág. 212.)",
+      "evidence": "Pregunta: ¿Qué dirección de desplazamiento predomina en una falla de rumbo?\nRespuesta: El movimiento es horizontal y paralelo al rumbo del plano de falla. (Pág. 212.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-p9xl7o-zed84m",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuándo se denomina transformante una falla de rumbo?",
+      "back": "Cuando acomoda el movimiento entre dos placas tectónicas. (Pág. 212.)",
+      "evidence": "Pregunta: ¿Cuándo se denomina transformante una falla de rumbo?\nRespuesta: Cuando acomoda el movimiento entre dos placas tectónicas. (Pág. 212.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-low2ln-1mzl9jf",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un horst en un relieve de bloques fallados?",
+      "back": "Un bloque relativamente elevado respecto de los adyacentes. (Págs. 210–211.)",
+      "evidence": "Pregunta: ¿Qué es un horst en un relieve de bloques fallados?\nRespuesta: Un bloque relativamente elevado respecto de los adyacentes. (Págs. 210–211.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-b94g06-vhajaa",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un graben o fosa tectónica?",
+      "back": "Un bloque relativamente hundido respecto de los adyacentes. (Págs. 210–211.)",
+      "evidence": "Pregunta: ¿Qué es un graben o fosa tectónica?\nRespuesta: Un bloque relativamente hundido respecto de los adyacentes. (Págs. 210–211.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1a6zgzq-x03lio",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué minerales residuales produce habitualmente la meteorización química de los feldespatos?",
+      "back": "Minerales de arcilla. (Págs. 240–241.)",
+      "evidence": "Pregunta: ¿Qué minerales residuales produce habitualmente la meteorización química de los feldespatos?\nRespuesta: Minerales de arcilla. (Págs. 240–241.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1r3bb3p-1i698d",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Por qué quedan granos de cuarzo al meteorizarse un granito?",
+      "back": "El cuarzo resiste la alteración química mejor que el feldespato y queda liberado al desagregarse la roca. (Pág. 241.)",
+      "evidence": "Pregunta: ¿Por qué quedan granos de cuarzo al meteorizarse un granito?\nRespuesta: El cuarzo resiste la alteración química mejor que el feldespato y queda liberado al desagregarse la roca. (Pág. 241.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-y8qw7l-14bo0yp",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué roca puede convertirse una acumulación de arena cuarzosa al litificarse?",
+      "back": "En una arenisca. (Pág. 241.)",
+      "evidence": "Pregunta: ¿En qué roca puede convertirse una acumulación de arena cuarzosa al litificarse?\nRespuesta: En una arenisca. (Pág. 241.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1hlvgnv-h2jxl3",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué relación sedimentaria se establece entre horsts y grábens en Basin and Range?",
+      "back": "Los bloques elevados aportan sedimentos por erosión y los bloques hundidos forman cuencas donde se acumulan. (Pág. 211.)",
+      "evidence": "Pregunta: ¿Qué relación sedimentaria se establece entre horsts y grábens en Basin and Range?\nRespuesta: Los bloques elevados aportan sedimentos por erosión y los bloques hundidos forman cuencas donde se acumulan. (Pág. 211.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-137fmz1-7chpgn",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué función cumplen los planos de estratificación en el ejemplo de las vetas hidrotermales?",
+      "back": "Sirven de vías de circulación para los fluidos que pueden precipitar minerales al enfriarse. (Pág. 84.)",
+      "evidence": "Pregunta: ¿Qué función cumplen los planos de estratificación en el ejemplo de las vetas hidrotermales?\nRespuesta: Sirven de vías de circulación para los fluidos que pueden precipitar minerales al enfriarse. (Pág. 84.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-fjm019-1cf9ur1",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo puede usarse un estrato para reconocer desplazamiento en un esquema de falla?",
+      "back": "Se sigue la misma capa a ambos lados del plano y se identifica el desfase entre sus dos tramos. (Págs. 209 y 211–212, figuras.)",
+      "evidence": "Pregunta: ¿Cómo puede usarse un estrato para reconocer desplazamiento en un esquema de falla?\nRespuesta: Se sigue la misma capa a ambos lados del plano y se identifica el desfase entre sus dos tramos. (Págs. 209 y 211–212, figuras.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-134b2ti-19to9f6",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué puede ocurrir a los sedimentos de un margen continental durante una colisión?",
+      "back": "Pueden incorporarse a la cordillera y quedar plegados y afectados por fallas. (Pág. 215.)",
+      "evidence": "Pregunta: ¿Qué puede ocurrir a los sedimentos de un margen continental durante una colisión?\nRespuesta: Pueden incorporarse a la cordillera y quedar plegados y afectados por fallas. (Pág. 215.)",
+      "tags": [],
+      "sourcePaths": [
+        "Presentaciones/Estudio-Earth-Science/Tarjetas-Earth-Science.md"
+      ],
+      "id": "fc-1tlvxku-r7agzi",
+      "state": {
+        "due": 1795395845501,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    }
+  ],
+  "gaps": [],
+  "contextPaths": []
+}

@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "deck-1795460463584-1cpdeu",
+  "title": "Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre",
+  "sourcePath": "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md",
+  "createdAt": 1795460463584,
+  "updatedAt": 1795460463584,
+  "cards": [
+    {
+      "front": "¿Qué es la alteración hidrotermal en las dorsales centrooceánicas?",
+      "back": "Es la alteración química de las rocas basálticas recién formadas por la circulación de agua marina a través de la corteza oceánica caliente.",
+      "evidence": "Es la alteración química de las rocas basálticas recién formadas producida por la circulación de agua marina a través de la corteza oceánica caliente.",
+      "tags": [
+        "geología",
+        "estratigrafía",
+        "hidrotermal"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "alteración hidrotermal",
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-10h7dzr-bc889f",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la ley de la superposición?",
+      "back": "Que en una secuencia no deformada de rocas sedimentarias, cada estrato es más antiguo que el que tiene por encima y más joven que el que tiene por debajo.",
+      "evidence": "Establece que en una secuencia no deformada de rocas sedimentarias, cada estrato es más antiguo que el que tiene por encima y más joven que el que tiene por debajo.",
+      "tags": [
+        "estratigrafía",
+        "datación_relativa"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "ley de la superposición",
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-1jze5or-ryrry5",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el principio de la horizontalidad original?",
+      "back": "Que las capas de sedimento se depositan de manera general en una posición horizontal o casi horizontal.",
+      "evidence": "Postula que las capas de sedimento se depositan de manera general en una posición horizontal o casi horizontal.",
+      "tags": [
+        "estratigrafía",
+        "datación_relativa"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "horizontalidad original",
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-1oj2de5-1yfx6x3",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué son las inclusiones en geología?",
+      "back": "Son fragmentos de una unidad de roca contenidos dentro de otra masa rocosa.",
+      "evidence": "Las inclusiones son fragmentos de una unidad de roca contenidos en el interior de otra masa rocosa.",
+      "tags": [
+        "estratigrafía",
+        "datación_relativa"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "inclusiones",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/LEZYVDCM.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-hmu46d-10jy6g7",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué relación de edad básica permiten inferir las inclusiones?",
+      "back": "Que la unidad que encierra las inclusiones es más joven que la roca de la que proceden los fragmentos.",
+      "evidence": "Dado que la roca adyacente debió existir previamente para aportar los fragmentos, la unidad que encierra las inclusiones es más joven.",
+      "tags": [
+        "estratigrafía",
+        "datación_relativa"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "edad relativa por inclusiones",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/LEZYVDCM.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-j5r6jr-1wc6zfp",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una discordancia angular?",
+      "back": "Es una discontinuidad estratigráfica en la que estratos sedimentarios inclinados o plegados quedan cubiertos por estratos más planos y jóvenes.",
+      "evidence": "Es una discontinuidad estratigráfica caracterizada por estratos sedimentarios inclinados o plegados sobre los cuales se depositan estratos más planos y jóvenes.",
+      "tags": [
+        "estratigrafía",
+        "discordancias"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "discordancia angular",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/LEZYVDCM.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-1yum99g-19er9xa",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una paraconformidad?",
+      "back": "Es una discontinuidad estratigráfica en la que los estratos por encima y por debajo del límite son paralelos.",
+      "evidence": "Es una ruptura o discontinuidad estratigráfica en la que los estratos situados por encima y por debajo del límite son paralelos.",
+      "tags": [
+        "estratigrafía",
+        "discordancias"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "paraconformidad",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/LEZYVDCM.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-bdbl0h-2tg22v",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una inconformidad?",
+      "back": "Es una discontinuidad estratigráfica que separa rocas ígneas o metamórficas más antiguas de estratos sedimentarios más jóvenes sobrepuestos.",
+      "evidence": "Es una discontinuidad estratigráfica donde la ruptura separa rocas ígneas intrusivas o metamórficas más antiguas de estratos sedimentarios más jóvenes sobrepuestos.",
+      "tags": [
+        "estratigrafía",
+        "discordancias"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "inconformidad",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/LEZYVDCM.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-yv20ka-183a288",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la correlación estratigráfica?",
+      "back": "Es la tarea de emparejar e interconectar en edad capas de rocas situadas en regiones geográficas distintas.",
+      "evidence": "Es la tarea geológica de emparejar e interconectar en edad capas de rocas localizadas en regiones geográficas distintas.",
+      "tags": [
+        "estratigrafía",
+        "correlación"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "correlación estratigráfica",
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-1jddhfo-4zdr76",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué postula el principio de la sucesión de fósiles?",
+      "back": "Que los organismos fósiles se sucedieron temporalmente en un orden definido y determinable en el registro geológico.",
+      "evidence": "Postula que los organismos fósiles se sucedieron temporalmente en un orden definido y determinable en el registro geológico.",
+      "tags": [
+        "estratigrafía",
+        "fósiles"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "sucesión de fósiles",
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-xddw8f-1qycvk5",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el número atómico?",
+      "back": "Es la cantidad de protones del núcleo.",
+      "evidence": "El número atómico representa la cantidad de protones del núcleo.",
+      "tags": [
+        "datación_radiométrica",
+        "núcleo_atómico"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "número atómico",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/YF2KEVXI.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-f1mlmn-12qk98x",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué sucede en la emisión alfa?",
+      "back": "El núcleo expulsa una partícula alfa formada por 2 protones y 2 neutrones; por eso el número atómico baja en 2 y la masa atómica en 4.",
+      "evidence": "En la emisión alfa, se expulsan 2 protones y 2 neutrones (partícula alfa), reduciendo el número másico en 4 y el número atómico en 2.",
+      "tags": [
+        "datación_radiométrica",
+        "desintegración_radiactiva"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "emisión alfa",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/YF2KEVXI.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-1p4mbjb-1u0huar",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué sucede en la emisión beta?",
+      "back": "Un neutrón se convierte en protón y se emite un electrón; el número atómico aumenta en 1 y la masa no cambia.",
+      "evidence": "En la emisión beta, la expulsión de un electrón (surgido de la conversión de un neutrón en protón) mantiene la masa atómica sin cambio y aumenta el número atómico en 1.",
+      "tags": [
+        "datación_radiométrica",
+        "desintegración_radiactiva"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "emisión beta",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/YF2KEVXI.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-19nt8ge-94e03s",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué sucede en la captura electrónica?",
+      "back": "Un electrón se une a un protón para formar un neutrón; el número atómico disminuye en 1 y la masa no cambia.",
+      "evidence": "En la captura electrónica, un electrón se une a un protón para formar un neutrón, manteniendo la masa atómica y reduciendo el número atómico en 1.",
+      "tags": [
+        "datación_radiométrica",
+        "desintegración_radiactiva"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "captura electrónica",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/YF2KEVXI.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-difl21-2jq9kx",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el período de semidesintegración?",
+      "back": "Es el tiempo que tarda en desintegrarse la mitad de los núcleos radiactivos inestables de una muestra.",
+      "evidence": "Es el tiempo requerido para que se desintegre la mitad de los núcleos radiactivos inestables de una muestra (isótopo padre).",
+      "tags": [
+        "datación_radiométrica",
+        "semidesintegración"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "período de semidesintegración",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/FRXMLKBB/2CVMWLHJ.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-13q8b4g-1rs223k",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué consiste la datación por radiocarbono?",
+      "back": "Es una técnica de datación radiométrica basada en la descomposición del carbono-14.",
+      "evidence": "Es la técnica de datación radiométrica basada en la descomposición del isótopo carbono-14.",
+      "tags": [
+        "datación_radiométrica",
+        "radiocarbono"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "datación por radiocarbono",
+      "sourcePaths": [
+        "Analisis/Tarbuck - Ciencias de la Tierra. Una introducción a la geología física.pdf-notas_analisis_a-partir-de-mis-subrayados-y-figuras-pre.md"
+      ],
+      "id": "fc-sp5u9e-fxkorg",
+      "state": {
+        "due": 1795460463584,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    }
+  ],
+  "gaps": [],
+  "contextPaths": []
+}

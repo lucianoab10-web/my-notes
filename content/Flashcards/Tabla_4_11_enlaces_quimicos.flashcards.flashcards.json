@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "id": "deck-1795545465403-u091ud",
+  "title": "Tabla_4_11_enlaces_quimicos.flashcards",
+  "sourcePath": "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md",
+  "createdAt": 1795545465403,
+  "updatedAt": 1795545465403,
+  "cards": [
+    {
+      "front": "¿Cuál es la intensidad del enlace covalente según la tabla?",
+      "back": "Muy fuerte.",
+      "evidence": "**Pregunta:** ¿Cuál es la intensidad del enlace covalente según la tabla?\n**Respuesta:** Muy fuerte.",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-efyi2q-ozt8hg",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo es el comportamiento eléctrico del enlace iónico en estado sólido y en estado de fusión/disolución?",
+      "back": "Es un mal conductor en estado sólido; en fusión y disolución conduce por transporte iónico.",
+      "evidence": "**Pregunta:** ¿Cómo es el comportamiento eléctrico del enlace iónico en estado sólido y en estado de fusión/disolución?\n**Respuesta:** Es un mal conductor en estado sólido; en fusión y disolución conduce por transporte iónico.",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-3xhed7-19daayf",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuál es la conducción eléctrica y su mecanismo en el enlace metálico?",
+      "back": "Son buenos conductores mediante conducción por transporte electrónico.",
+      "evidence": "**Pregunta:** ¿Cuál es la conducción eléctrica y su mecanismo en el enlace metálico?\n**Respuesta:** Son buenos conductores mediante conducción por transporte electrónico.",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-1l6mnm-5xgcbu",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo es el comportamiento eléctrico del enlace de van der Waals en estados sólido y líquido?",
+      "back": "Es aislante en ambos estados (sólido y líquido).",
+      "evidence": "**Pregunta:** ¿Cómo es el comportamiento eléctrico del enlace de van der Waals en estados sólido y líquido?\n**Respuesta:** Es aislante en ambos estados (sólido y líquido).",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-1h7ywuh-p329uj",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué disolventes es soluble el enlace iónico?",
+      "back": "Es soluble en disolventes polares, formando disoluciones que contienen iones.",
+      "evidence": "**Pregunta:** ¿En qué disolventes es soluble el enlace iónico?\n**Respuesta:** Es soluble en disolventes polares, formando disoluciones que contienen iones.",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-1azfryf-1tpqu2p",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuál es la solubilidad del enlace metálico?",
+      "back": "Es insoluble, excepto en ácidos o álcalis por reacción química.",
+      "evidence": "**Pregunta:** ¿Cuál es la solubilidad del enlace metálico?\n**Respuesta:** Es insoluble, excepto en ácidos o álcalis por reacción química.",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-1gtuc5n-1k4xfor",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué tipo de disolventes se disuelve el enlace de van der Waals?",
+      "back": "Es soluble en disolventes orgánicos formando soluciones.",
+      "evidence": "**Pregunta:** ¿En qué tipo de disolventes se disuelve el enlace de van der Waals?\n**Respuesta:** Es soluble en disolventes orgánicos formando soluciones.",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-10rtzzr-1j5vfrr",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuáles son las características estructurales del enlace covalente?",
+      "back": "Es altamente direccional y posee estructuras de baja coordinación y simetría.",
+      "evidence": "**Pregunta:** ¿Cuáles son las características estructurales del enlace covalente?\n**Respuesta:** Es altamente direccional y posee estructuras de baja coordinación y simetría.",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-zdf5pz-oqmosd",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo es la estructura del enlace metálico en cuanto a direccionalidad, coordinación y simetría?",
+      "back": "Es no direccional y presenta estructuras de muy alta coordinación y simetría.",
+      "evidence": "**Pregunta:** ¿Cómo es la estructura del enlace metálico en cuanto a direccionalidad, coordinación y simetría?\n**Respuesta:** Es no direccional y presenta estructuras de muy alta coordinación y simetría.",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-1liwo6q-1v5cpfi",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cuáles son las propiedades mecánicas caracterizadas en el enlace metálico?",
+      "back": "Dureza de pequeña a moderada, deslizamiento común y alta plasticidad (séctil, dúctil, maleable).",
+      "evidence": "**Pregunta:** ¿Cuáles son las propiedades mecánicas caracterizadas en el enlace metálico?\n**Respuesta:** Dureza de pequeña a moderada, deslizamiento común y alta plasticidad (séctil, dúctil, maleable).",
+      "tags": [],
+      "sourcePaths": [
+        "Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md"
+      ],
+      "id": "fc-nxow3f-13a9vvv",
+      "state": {
+        "due": 1795545465403,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    }
+  ],
+  "gaps": [],
+  "contextPaths": []
+}

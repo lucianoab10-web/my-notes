@@ -1,0 +1,1816 @@
+{
+  "schemaVersion": 1,
+  "motherPath": "pretrash zone/certamen pye3.md",
+  "version": 1795697499379,
+  "notes": [
+    {
+      "path": "compartidos/second-brain/markdowns/Ice-house.md",
+      "cards": [
+        {
+          "front": "¿Qué es un escenario climático ice-house?",
+          "back": "Es un escenario climático por el que ha pasado sucesivas veces la Tierra a lo largo de su historia y que está caracterizado por la presencia de, al menos, un casquete polar.",
+          "evidence": "Escenario climático por el que ha pasado sucesivas veces la Tierra a lo largo de su historia y que está caracterizado por la presencia de, al menos, un casquete polar.",
+          "tags": [
+            "clima",
+            "ice-house"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "Ice-house",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Ice-house.md"
+          ],
+          "notePart": "fc-1nehw7y-12nuktc"
+        },
+        {
+          "front": "¿En qué situación climática vivimos actualmente respecto a un ice-house?",
+          "back": "Vivimos en un intervalo relativamente cálido, llamado interglacial, dentro de una prolongada etapa de ice-house.",
+          "evidence": "En la actualidad, vivimos en un intervalo relativamente cálido (interglacial) dentro de una prolongada etapa de ice-house",
+          "tags": [
+            "clima",
+            "ice-house",
+            "interglacial"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "Ice-house",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Ice-house.md"
+          ],
+          "notePart": "fc-1ifsirr-1v1ohrf"
+        },
+        {
+          "front": "¿Cuándo se inició la prolongada etapa de ice-house actual?",
+          "back": "Se inició hace unos 33 millones de años.",
+          "evidence": "que se inició hace unos 33 millones de años.",
+          "tags": [
+            "clima",
+            "ice-house"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Ice-house",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Ice-house.md"
+          ],
+          "notePart": "fc-1pfy10v-19mx2rz"
+        }
+      ],
+      "gaps": [],
+      "contextPaths": [],
+      "revision": 1795696363863
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Green-house.md",
+      "cards": [
+        {
+          "front": "¿Qué es un escenario Green-house?",
+          "back": "Es un escenario climático por el que ha pasado sucesivas veces la Tierra a lo largo de su historia y que está caracterizado por la ausencia de casquetes polares.",
+          "evidence": "Escenario climático por el que ha pasado sucesivas veces la Tierra a lo largo de su historia y que está caracterizado por la ausencia de casquetes polares.",
+          "tags": [
+            "paleoclima",
+            "Green-house"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "Green-house",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Green-house.md"
+          ],
+          "notePart": "fc-tg5cil-1ofcph5"
+        },
+        {
+          "front": "¿Qué rasgos describen los largos períodos Green-house?",
+          "back": "Tienen elevado nivel del mar, alta temperatura media y menor gradiente térmico entre ecuador y polos.",
+          "evidence": "Define largos períodos de la historia terrestre caracterizados por un elevado nivel del mar, alta temperatura media, y menor gradiente térmico entre ecuador y polos.",
+          "tags": [
+            "paleoclima",
+            "Green-house"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Green-house",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Green-house.md"
+          ],
+          "notePart": "fc-1lb85p0-1unl6ju"
+        }
+      ],
+      "gaps": [],
+      "contextPaths": [],
+      "revision": 1795697323854
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Grandes Provincias Igneas -- LIP.md",
+      "cards": [
+        {
+          "front": "¿Qué son las Grandes Provincias Ígneas (LIP)?",
+          "back": "Son enormes acumulaciones de rocas volcánicas y plutónicas.",
+          "evidence": "Son enormes acumulaciones de rocas volcánicas y plutónicas",
+          "tags": [
+            "LIP",
+            "vulcanismo"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "Grandes Provincias Ígneas (LIP)",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Grandes Provincias Igneas -- LIP.md"
+          ],
+          "notePart": "fc-1mzk38m-vprap6"
+        },
+        {
+          "front": "¿En qué consisten las Grandes Provincias Ígneas como proceso geológico?",
+          "back": "Son el resultado de la extrusión masiva de material desde el interior de la Tierra durante un episodio de excepcional actividad ígnea.",
+          "evidence": "resultado de la extrusión masiva de material desde el interior de la Tierra durante un episodios de excepcional actividad ígnea.",
+          "tags": [
+            "LIP",
+            "vulcanismo"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "Grandes Provincias Ígneas (LIP)",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Grandes Provincias Igneas -- LIP.md"
+          ],
+          "notePart": "fc-1powtbz-hoij87"
+        },
+        {
+          "front": "¿Qué magnitud alcanzan las Grandes Provincias Ígneas?",
+          "back": "Pueden alcanzar extensiones de millones de kilómetros cuadrados y volúmenes del orden de un millón de kilómetros cúbicos.",
+          "evidence": "Alcanzan extensiones de millones de kilómetros cuadrados y volúmenes del orden de un millón de kilómetros cúbicos.",
+          "tags": [
+            "LIP",
+            "magnitud"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Grandes Provincias Ígneas (LIP)",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Grandes Provincias Igneas -- LIP.md"
+          ],
+          "notePart": "fc-14jsbmt-1u7qe8x"
+        },
+        {
+          "front": "¿Cuánto puede durar la fase principal de actividad magmática en una Gran Provincia Ígnea?",
+          "back": "Puede durar miles o decenas de miles de años.",
+          "evidence": "En muchos casos, la fase de actividad magmática principal es muy rápida, ya que puede durar miles o decenas de miles de años.",
+          "tags": [
+            "LIP",
+            "tiempo"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Grandes Provincias Ígneas (LIP)",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Grandes Provincias Igneas -- LIP.md"
+          ],
+          "notePart": "fc-dn427l-n6f9hp"
+        },
+        {
+          "front": "¿Qué efecto climático se asocia a las Grandes Provincias Ígneas según la nota?",
+          "back": "Su influencia en el clima terrestre ha sido enorme.",
+          "evidence": "Su influencia en el clima terrestre ha sidoo  enorme",
+          "tags": [
+            "LIP",
+            "clima"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "Grandes Provincias Ígneas (LIP)",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Grandes Provincias Igneas -- LIP.md"
+          ],
+          "notePart": "fc-74gmqj-gl26l5"
+        },
+        {
+          "front": "¿Qué emisiones se asocian a las Grandes Provincias Ígneas?",
+          "back": "Producen grandes emisiones de dióxido de carbono y otros gases a la atmósfera.",
+          "evidence": "al producir grandes emisiones de dióxido de carbono y otros gases a la atmósfera",
+          "tags": [
+            "LIP",
+            "atmósfera"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "Grandes Provincias Ígneas (LIP)",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Grandes Provincias Igneas -- LIP.md"
+          ],
+          "notePart": "fc-dgc2d3-i0nhsd"
+        },
+        {
+          "front": "¿En qué lapso ocurren esas emisiones atmosféricas asociadas a las Grandes Provincias Ígneas?",
+          "back": "Ocurren en un lapso de tiempo relativamente breve.",
+          "evidence": "en un lapso de tiempo relativamente breve",
+          "tags": [
+            "LIP",
+            "atmósfera",
+            "tiempo"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Grandes Provincias Ígneas (LIP)",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Grandes Provincias Igneas -- LIP.md"
+          ],
+          "notePart": "fc-1mpz1wu-z6mdsc"
+        },
+        {
+          "front": "¿Con qué se relacionan muchos períodos hipertermales en la nota?",
+          "back": "Con perturbaciones del efecto invernadero.",
+          "evidence": "Muchos períodos hipertermales tienen su origen en esas perturbaciones del efecto invernadero.",
+          "tags": [
+            "LIP",
+            "clima",
+            "efecto_invernadero"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "Grandes Provincias Ígneas (LIP)",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Grandes Provincias Igneas -- LIP.md"
+          ],
+          "notePart": "fc-1wunye9-wad6y3"
+        }
+      ],
+      "gaps": [],
+      "contextPaths": [],
+      "revision": 1795697333725
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Albedo.md",
+      "cards": [
+        {
+          "front": "¿Qué es el albedo?",
+          "back": "Es la fracción de la radiación solar que es reflejada por una superficie, expresada como porcentaje.",
+          "evidence": "Fracción de la radiación solar que es reflejada por una superficie, expresado como porcentaje.",
+          "tags": [
+            "albedo",
+            "definición"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "Albedo",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Albedo.md"
+          ],
+          "notePart": "fc-13gurcw-ajjztg"
+        },
+        {
+          "front": "¿Qué significa que el albedo terrestre resulte de la integración de albedos de varias superficies?",
+          "back": "Que el albedo terrestre se obtiene a partir de los albedos de las superficies sobre las que incide la radiación solar.",
+          "evidence": "El albedo terrestre resulta de la integración de los albedos de las superficies sobre las que la radiación solar incide (principalmente océanos, bosques, desiertos, nubes, aerosoles, hielo y nieve).",
+          "tags": [
+            "albedo",
+            "Tierra"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "Albedo terrestre",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Albedo.md"
+          ],
+          "notePart": "fc-nce9lv-1mmzfy3"
+        },
+        {
+          "front": "¿Qué superficies se mencionan como principales en el albedo terrestre?",
+          "back": "Océanos, bosques, desiertos, nubes, aerosoles, hielo y nieve.",
+          "evidence": "El albedo terrestre resulta de la integración de los albedos de las superficies sobre las que la radiación solar incide (principalmente océanos, bosques, desiertos, nubes, aerosoles, hielo y nieve).",
+          "tags": [
+            "albedo",
+            "superficies"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Superficies del albedo terrestre",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Albedo.md"
+          ],
+          "notePart": "fc-1y7cefm-ykfjpi"
+        }
+      ],
+      "gaps": [],
+      "contextPaths": [],
+      "revision": 1795697339048
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Circulación termohalina.md",
+      "cards": [
+        {
+          "front": "¿Qué es la circulación termohalina?",
+          "back": "Es una circulación oceánica a gran escala.",
+          "evidence": "Circulación oceánica a gran escala",
+          "tags": [
+            "circulación_termohalina",
+            "océano"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "Circulación termohalina",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Circulación termohalina.md"
+          ],
+          "notePart": "fc-1b714z8-miycou"
+        },
+        {
+          "front": "¿En qué consiste el origen de la circulación termohalina?",
+          "back": "Tiene su origen en la transformación de las aguas superficiales poco densas en aguas intermedias y profundas de mayor intensidad.",
+          "evidence": "que tiene su origen en la transformación de las aguas superficiales poco densas en aguas intermedias y profundas de mayor intensidad",
+          "tags": [
+            "circulación_termohalina",
+            "procesos_oceánicos"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "Circulación termohalina",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Circulación termohalina.md"
+          ],
+          "notePart": "fc-ts8imf-mc97vn"
+        },
+        {
+          "front": "¿Dónde ocurre la transformación que origina la circulación termohalina?",
+          "back": "Ocurre en las zonas polares.",
+          "evidence": "que ocurre en las zonas polares",
+          "tags": [
+            "circulación_termohalina",
+            "zonas_polares"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "Circulación termohalina",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Circulación termohalina.md"
+          ],
+          "notePart": "fc-w7pd31-3cvoob"
+        },
+        {
+          "front": "¿Qué proceso se menciona como contrario a la transformación que origina la circulación termohalina?",
+          "back": "El proceso contrario, muchos más difuso y extendido regionalmente.",
+          "evidence": "y el proceso contrario, muchos más difuso y extendido regionalmente.",
+          "tags": [
+            "circulación_termohalina",
+            "procesos_oceánicos"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "Circulación termohalina",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Circulación termohalina.md"
+          ],
+          "notePart": "fc-1i5i2zt-1xpealh"
+        },
+        {
+          "front": "¿De qué dependen de forma primordial los cambios en la densidad de las aguas?",
+          "back": "Dependen de variaciones en su salinidad y su temperatura.",
+          "evidence": "Los cambios en la densidad de las aguas vienen determinados de forma primordial por variaciones en su salinidad y su temperatura",
+          "tags": [
+            "circulación_termohalina",
+            "densidad_del_agua"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "Densidad del agua",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Circulación termohalina.md"
+          ],
+          "notePart": "fc-axln3a-vkle9e"
+        },
+        {
+          "front": "¿Qué otros factores influyen en la configuración de la circulación termohalina?",
+          "back": "Influyen los vientos, las mareas, la presencia de banquisas de hielo y la configuración de océanos.",
+          "evidence": "si bien otros factores, como el vientos, las mareas, la presencia de banquisas de hielo y la configuración de océanos influyen en su configuración.",
+          "tags": [
+            "circulación_termohalina",
+            "factores"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Circulación termohalina",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Circulación termohalina.md"
+          ],
+          "notePart": "fc-1cyh3av-og3sld"
+        }
+      ],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Circulación termohalina.md · Definición básica de la circulación termohalina como circulación oceánica a gran escala y su relación con la densidad del agua."
+      ],
+      "contextPaths": [],
+      "revision": 1795697347132
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Realimentación climática.md",
+      "cards": [
+        {
+          "front": "¿Qué es la realimentación climática?",
+          "back": "Es el proceso por el cual un cambio en un parámetro climático desencadena otros procesos que conducen, a su vez, a una modificación del primero.",
+          "evidence": "Proceso por el cual un cambio en un parámetro climático desencadena otros procesos que conducen, a su vez, a una modificación del primero.",
+          "tags": [
+            "clima",
+            "realimentación_climática"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "realimentación climática",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Realimentación climática.md"
+          ],
+          "notePart": "fc-1x5dsqv-1mdmcbf"
+        },
+        {
+          "front": "¿Cuándo se habla de realimentación positiva?",
+          "back": "Cuando el segundo mecanismo amplifica la perturbación inicial.",
+          "evidence": "Se habla de realimentación positiva cuando el segundo mecanismo amplifica la perturbación inicial",
+          "tags": [
+            "clima",
+            "realimentación_climática"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "realimentación positiva",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Realimentación climática.md"
+          ],
+          "notePart": "fc-x4uj4w-1mwhozs"
+        },
+        {
+          "front": "¿Cuándo se habla de realimentación negativa?",
+          "back": "Cuando el segundo mecanismo atenúa o debilita la perturbación inicial.",
+          "evidence": "y de realimentación negativa cuando lo atenúa o debilita.",
+          "tags": [
+            "clima",
+            "realimentación_climática"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "realimentación negativa",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Realimentación climática.md"
+          ],
+          "notePart": "fc-1k51zl0-hay0wc"
+        }
+      ],
+      "gaps": [],
+      "contextPaths": [],
+      "revision": 1795697353681
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Permafrost.md",
+      "cards": [
+        {
+          "front": "¿Qué es el permafrost?",
+          "back": "Es suelo, sedimento o roca que permanece congelado en el tiempo; normalmente se considera un mínimo de dos años.",
+          "evidence": "Suelo, sedimento o roca que permanece congelado en el tiempo (normalmente se considera un mínimo de dos años).",
+          "tags": [
+            "Permafrost"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "permafrost",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Permafrost.md"
+          ],
+          "notePart": "fc-1m1xsq1-6d6olp"
+        },
+        {
+          "front": "¿Cuánto puede medir el grosor del permafrost y qué tiempo de formación requiere?",
+          "back": "Puede llegar a ser de decenas o cientos de metros, pero para ello se requieren miles o decenas de miles de años.",
+          "evidence": "El grosor del permafrost puede llegar a ser de decenas o cientos de metros, pero para ello se requieren miles o decenas de miles de años.",
+          "tags": [
+            "Permafrost"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "permafrost",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Permafrost.md"
+          ],
+          "notePart": "fc-1drj98v-1y1zjf3"
+        },
+        {
+          "front": "¿Qué papel cumple el permafrost respecto al carbono?",
+          "back": "Es un importante almacén de carbono, incluido el hidrato de gas.",
+          "evidence": "El permafrost es un importante almacén de carbono, incluido el hidrato de gas.",
+          "tags": [
+            "Permafrost"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "permafrost",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Permafrost.md"
+          ],
+          "notePart": "fc-lzrp55-12nvu9"
+        }
+      ],
+      "gaps": [],
+      "contextPaths": [],
+      "revision": 1795697359126
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Ciclos de Milankovitch.md",
+      "cards": [],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Ciclos de Milankovitch.md · No se obtuvieron tarjetas con una cita verificable de esta nota."
+      ],
+      "contextPaths": [],
+      "revision": 1795697373237
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Eventos Heinrich.md",
+      "cards": [],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Eventos Heinrich.md · No se obtuvieron tarjetas con una cita verificable de esta nota."
+      ],
+      "contextPaths": [],
+      "revision": 1795697378702
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md",
+      "cards": [
+        {
+          "front": "¿Qué es una extinción masiva?",
+          "back": "Es la pérdida abrupta de una proporción importante de la biodiversidad en un intervalo geológicamente corto.",
+          "evidence": "Pérdida abrupta de una proporción importante de la biodiversidad en un intervalo geológicamente corto.",
+          "tags": [
+            "extinciones",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "extinción masiva",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-16pjww3-19tue8d"
+        },
+        {
+          "front": "¿Qué es la tasa de fondo en extinción?",
+          "back": "Es la extinción habitual y gradual de taxones a lo largo del tiempo.",
+          "evidence": "- **Tasa de fondo:** extinción habitual y gradual de taxones a lo largo del tiempo.",
+          "tags": [
+            "extinciones",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "tasa de fondo",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-12d6cgl-hhf0k3"
+        },
+        {
+          "front": "¿Qué es un evento de extinción?",
+          "back": "Es un aumento brusco de la extinción por encima de la tasa de fondo.",
+          "evidence": "- **Evento de extinción:** aumento brusco de la extinción por encima de esa tasa.",
+          "tags": [
+            "extinciones",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "evento de extinción",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-pp1lv1-q8hlpb"
+        },
+        {
+          "front": "¿Qué es una crisis biológica?",
+          "back": "Es una perturbación severa de la biosfera que puede disparar cambios físicos, químicos y biológicos conectados.",
+          "evidence": "- **Crisis biológica:** perturbación severa de la biosfera que puede disparar cambios físicos, químicos y biológicos conectados.",
+          "tags": [
+            "extinciones",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "crisis biológica",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1c1opgf-1gircfz"
+        },
+        {
+          "front": "¿Qué es un ecosistema?",
+          "back": "Es una red de interacciones entre organismos y ambiente.",
+          "evidence": "Un ecosistema es una red de interacciones entre organismos y ambiente.",
+          "tags": [
+            "ecología",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "ecosistema",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-u6qao7-1tpud5r"
+        },
+        {
+          "front": "¿Qué es una cascada trófica?",
+          "back": "Es un efecto en cadena que ocurre cuando disminuyen los productores y luego se reduce el alimento de herbívoros y depredadores.",
+          "evidence": "Si disminuyen los productores —por ejemplo, fitoplancton o plantas—, se reduce el alimento de los herbívoros y luego el de los depredadores. Ese efecto en cadena es una **cascada trófica**.",
+          "tags": [
+            "ecología",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "cascada trófica",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1g640po-1wiinli"
+        },
+        {
+          "front": "¿Qué fue la extinción Permo-Triásica?",
+          "back": "Fue la crisis ocurrida hace unos 252 millones de años, en el límite entre el Pérmico y el Triásico, que marca el final del Paleozoico y el inicio del Mesozoico.",
+          "evidence": "La crisis ocurrió hace unos 252 millones de años, en el límite entre el Pérmico y el Triásico, y marca el final del Paleozoico y el inicio del Mesozoico.",
+          "tags": [
+            "P-T",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "extinción Permo-Triásica",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-k3da4s-1938kxw"
+        },
+        {
+          "front": "¿Qué relación temporal se indica entre la extinción Permo-Triásica y las eras geológicas?",
+          "back": "Marca el final del Paleozoico y el inicio del Mesozoico.",
+          "evidence": "y marca el final del Paleozoico y el inicio del Mesozoico.",
+          "tags": [
+            "P-T",
+            "relación"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "límite Pérmico-Triásico y eras geológicas",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-16qczrt-1tjbpqv"
+        },
+        {
+          "front": "¿Cómo era Pangea antes de la crisis P–T?",
+          "back": "Las tierras formaban el supercontinente Pangea, rodeado por el océano global Panthalassa; al este se encontraba el océano Tetis.",
+          "evidence": "Las tierras formaban el supercontinente **Pangea**, rodeado por el océano global **Panthalassa**; al este se encontraba el océano Tetis.",
+          "tags": [
+            "P-T",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "Pangea y océanos asociados",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1rt6xdq-lgb9m0"
+        },
+        {
+          "front": "¿Qué rasgo climático tenía el interior de Pangea?",
+          "back": "Tenía un clima continental extremo, con grandes regiones cálidas y áridas y fuertes diferencias estacionales.",
+          "evidence": "El interior de Pangea tenía un clima continental extremo, con grandes regiones cálidas y áridas y fuertes diferencias estacionales.",
+          "tags": [
+            "P-T",
+            "property"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "clima interior de Pangea",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-hfo3y-1qfvpjq"
+        },
+        {
+          "front": "¿Qué grupos marinos se mencionan como presentes antes de la crisis P–T?",
+          "back": "Braquiópodos, briozoos, esponjas, corales rugosos y tabulados, trilobites tardíos, ammonoideos y peces.",
+          "evidence": "Los ambientes marinos incluían braquiópodos, briozoos, esponjas, corales rugosos y tabulados, trilobites tardíos, ammonoideos y peces.",
+          "tags": [
+            "P-T",
+            "property"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "fauna marina pre-P–T",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-a56wnj-ip0uqj"
+        },
+        {
+          "front": "¿Qué fauna y flora se mencionan en Gondwana antes de la crisis P–T?",
+          "back": "En Gondwana había bosques dominados por la flora de Glossopteris y los terápsidos eran vertebrados terrestres dominantes.",
+          "evidence": "En Gondwana había bosques dominados por la flora de **Glossopteris**. Los terápsidos eran vertebrados terrestres dominantes",
+          "tags": [
+            "P-T",
+            "property"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "Gondwana antes de la crisis P–T",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-baq486-187xhwo"
+        },
+        {
+          "front": "¿Qué magnitud de pérdida marina se menciona para la crisis P–T?",
+          "back": "Se mencionan alrededor de 80–85 % de los géneros marinos y hasta aproximadamente 96 % de las especies marinas en el video.",
+          "evidence": "Las transcripciones y las diapositivas muestran cifras distintas: alrededor de 80–85 % de los géneros marinos, hasta aproximadamente 96 % de las especies marinas en el video",
+          "tags": [
+            "P-T",
+            "property"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "magnitud de la extinción P–T",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1agjaue-14ap800"
+        },
+        {
+          "front": "¿Qué precaución se debe tener al usar las cifras de la crisis P–T?",
+          "back": "No se deben combinar como si midieran lo mismo, porque unas hablan de especies, otras de géneros o de vertebrados terrestres, y dependen del registro y del grupo estudiado.",
+          "evidence": "Estas cifras no se deben combinar como si midieran lo mismo: unas hablan de **especies**, otras de **géneros** o de **vertebrados terrestres**, y dependen del registro y del grupo estudiado.",
+          "tags": [
+            "P-T",
+            "relación"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "interpretación de las cifras de extinción",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-ihgipr-me8c2b"
+        },
+        {
+          "front": "¿Qué causa principal propone la clase para la extinción P–T?",
+          "back": "El gran vulcanismo de las Trampas Siberianas, una gran provincia ígnea.",
+          "evidence": "La explicación principal de la clase es el gran vulcanismo de las **Trampas Siberianas**, una gran provincia ígnea.",
+          "tags": [
+            "P-T",
+            "causas"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "Trampas Siberianas",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1ihe7tj-cfr4f5"
+        },
+        {
+          "front": "¿Qué secuencia general se propone para la crisis P–T?",
+          "back": "Vulcanismo y calentamiento → alteración atmosférica y oceánica → estrés en productores y hábitats → anoxia, acidificación y colapso de redes tróficas.",
+          "evidence": "La secuencia general propuesta es:\n\n**Vulcanismo y calentamiento → alteración atmosférica y oceánica → estrés en productores y hábitats → anoxia, acidificación y colapso de redes tróficas.**",
+          "tags": [
+            "P-T",
+            "proceso"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "secuencia causal P–T",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-136n7br-d3vsel"
+        },
+        {
+          "front": "¿Qué significa que la reconstrucción de la crisis P–T sea multiproxy?",
+          "back": "Que combina varios tipos de evidencia, porque una sola señal no basta para reconstruir una crisis global.",
+          "evidence": "La reconstrucción es **multiproxy**: combina varios tipos de evidencia, porque una sola señal no basta para reconstruir una crisis global.",
+          "tags": [
+            "P-T",
+            "evidencia"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "reconstrucción multiproxy",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1kcovoz-1v5h8gt"
+        },
+        {
+          "front": "¿Qué aporta la recuperación después de la crisis P–T?",
+          "back": "Fue lenta y escalonada, con un rango aproximado de 5–10 millones de años.",
+          "evidence": "La recuperación ecológica fue lenta y escalonada. La clase da un rango aproximado de 5–10 millones de años.",
+          "tags": [
+            "P-T",
+            "recuperación"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "recuperación ecológica P–T",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-6oc63f-qnn60d"
+        },
+        {
+          "front": "¿Qué son los taxones Lázaro?",
+          "back": "Son grupos que desaparecen temporalmente del registro fósil y reaparecen después.",
+          "evidence": "Los **taxones Lázaro** son grupos que desaparecen temporalmente del registro fósil y reaparecen después.",
+          "tags": [
+            "P-T",
+            "definiciones"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "taxón Lázaro",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-jnd9gl-vfterr"
+        },
+        {
+          "front": "¿Qué advierte la clase sobre la ausencia de taxones Lázaro en una sección?",
+          "back": "Que no demuestra necesariamente una extinción global, porque pueden haber sido raros o estar pobremente representados.",
+          "evidence": "Su ausencia en una sección no demuestra necesariamente una extinción global: pueden haber sido raros o estar pobremente representados.",
+          "tags": [
+            "P-T",
+            "relación"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "interpretación de taxones Lázaro",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-lttzts-12louau"
+        },
+        {
+          "front": "¿Qué grupos se expandieron durante el Triásico según los apuntes?",
+          "back": "Se expandieron ammonoideos y arcosaurios; los primeros mamíferos aparecieron hacia el Triásico tardío.",
+          "evidence": "Durante el Triásico se expandieron ammonoideos y arcosaurios; los primeros mamíferos aparecieron hacia el Triásico tardío.",
+          "tags": [
+            "P-T",
+            "recuperación"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "fauna del Triásico",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-l5vr0i-lcsfvy"
+        },
+        {
+          "front": "¿Qué ocurrió con Glossopteris después de la crisis P–T?",
+          "back": "Su desaparición fue seguida por otros conjuntos florísticos, entre ellos Dicroidium en Gondwana.",
+          "evidence": "En el ámbito vegetal, la desaparición de Glossopteris fue seguida por otros conjuntos florísticos, entre ellos Dicroidium en Gondwana.",
+          "tags": [
+            "P-T",
+            "recuperación"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "reemplazo florístico tras P–T",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1q42rws-174nkig"
+        },
+        {
+          "front": "¿Qué tamaño tiene aproximadamente el cráter Chicxulub?",
+          "back": "Mide aproximadamente 180–200 km.",
+          "evidence": "el cráter Chicxulub mide aproximadamente 180–200 km.",
+          "tags": [
+            "K-Pg",
+            "property"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "cráter Chicxulub",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-mdm9jm-ka3876"
+        },
+        {
+          "front": "¿Cuáles son las cinco fases de efectos del impacto de Chicxulub según el video?",
+          "back": "Segundos: impacto, vaporización de roca y onda de choque; minutos y horas: ondas sísmicas, tsunamis, eyección y reentrada; días a años: polvo, hollín y aerosoles reducen la luz; semanas a años: posibles lluvias ácidas y cambios químicos oceánicos; décadas en adelante: consecuencias ecológicas y recuperación.",
+          "evidence": "El video organiza los efectos en cinco fases:\n\n1. **Segundos:** impacto, vaporización de roca y onda de choque.\n2. **Minutos y horas:** ondas sísmicas, tsunamis, eyección y reentrada de material; la magnitud de los incendios sigue siendo un tema de estudio.\n3. **Días a años:** polvo, hollín y aerosoles reducen la luz y enfrían el planeta, afectando la fotosíntesis.\n4. **Semanas a años:** posibles lluvias ácidas y cambios en la química oceánica.\n5. **Décadas en adelante:** consecuencias ecológicas y recuperación de los ecosistemas.",
+          "tags": [
+            "K-Pg",
+            "proceso"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "fases del impacto de Chicxulub",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1kci72f-6lg0wh"
+        },
+        {
+          "front": "¿Qué grupos desaparecieron en la extinción K–Pg según los apuntes?",
+          "back": "Desaparecieron los dinosaurios no avianos, pterosaurios, ammonites, belemnites y grandes reptiles marinos.",
+          "evidence": "La extinción K–Pg eliminó a los dinosaurios **no avianos**, pero las aves sobrevivieron. También desaparecieron pterosaurios, ammonites, belemnites y grandes reptiles marinos.",
+          "tags": [
+            "K-Pg",
+            "propiedad"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "grupos afectados por la extinción K–Pg",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1dx309q-t0lq10"
+        },
+        {
+          "front": "¿Qué relación se indica entre la extinción K–Pg y las aves?",
+          "back": "La extinción eliminó a los dinosaurios no avianos, pero las aves sobrevivieron.",
+          "evidence": "La extinción K–Pg eliminó a los dinosaurios **no avianos**, pero las aves sobrevivieron.",
+          "tags": [
+            "K-Pg",
+            "relación"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "dinosaurios no avianos y aves en K–Pg",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-eh7qks-hrllmy"
+        },
+        {
+          "front": "¿Qué ocurre con la biodiversidad después de la extinción K–Pg?",
+          "back": "Quedan nichos ecológicos vacantes y mamíferos, aves modernas y plantas con flor se diversifican en los millones de años posteriores.",
+          "evidence": "La extinción K–Pg dejó nichos ecológicos vacantes. Mamíferos, aves modernas y plantas con flor se diversificaron en los millones de años posteriores.",
+          "tags": [
+            "Cenozoico",
+            "proceso"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "diversificación posterior al K–Pg",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-h7u4v-mgnfat"
+        },
+        {
+          "front": "¿Qué idea central resume la radiación adaptativa?",
+          "back": "Que un linaje se diversifica en formas que usan distintos recursos o ambientes.",
+          "evidence": "La idea central es la **radiación adaptativa**: un linaje se diversifica en formas que usan distintos recursos o ambientes.",
+          "tags": [
+            "evolución",
+            "definiciones"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "radiación adaptativa",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1b6g81o-xslqcw"
+        },
+        {
+          "front": "¿Qué relación ejemplifica la radiación adaptativa en aves y mamíferos?",
+          "back": "La forma de los picos de las aves y la diversidad de dientes de mamíferos ilustran cómo diferentes estructuras se relacionan con distintas dietas.",
+          "evidence": "La forma de los picos de las aves y la diversidad de dientes de mamíferos ilustran cómo diferentes estructuras se relacionan con distintas dietas.",
+          "tags": [
+            "evolución",
+            "relación"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "estructura y dieta",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1h539hy-1angvo6"
+        },
+        {
+          "front": "¿Qué es el aislamiento de Sudamérica durante gran parte del Cenozoico?",
+          "back": "Que Sudamérica estuvo aislada de Norteamérica y evolucionó como un continente-isla.",
+          "evidence": "Durante gran parte del Cenozoico, Sudamérica estuvo aislada de Norteamérica y evolucionó como un continente-isla.",
+          "tags": [
+            "Sudamérica",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "aislamiento de Sudamérica",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-ovq4fs-1lgf2rs"
+        },
+        {
+          "front": "¿Qué es la convergencia evolutiva?",
+          "back": "Es cuando formas similares evolucionan de manera independiente ante presiones o funciones parecidas.",
+          "evidence": "La semejanza entre organismos de linajes distintos puede ser **convergencia evolutiva**: formas similares evolucionan de manera independiente ante presiones o funciones parecidas.",
+          "tags": [
+            "evolución",
+            "definiciones"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "convergencia evolutiva",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-vx1tjm-y5joo4"
+        },
+        {
+          "front": "¿Qué fue el GABI?",
+          "back": "Fue el intercambio de fauna entre Sudamérica y Norteamérica asociado con la formación del puente terrestre centroamericano.",
+          "evidence": "El **GABI** (*Great American Biotic Interchange*) fue el intercambio de fauna entre Sudamérica y Norteamérica asociado con la formación del puente terrestre centroamericano.",
+          "tags": [
+            "Sudamérica",
+            "base"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "GABI",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-gs7v6v-1gk65zn"
+        },
+        {
+          "front": "¿Qué mamíferos del norte se mencionan en el GABI?",
+          "back": "Félidos, cánidos, ciervos, roedores y camélidos.",
+          "evidence": "mamíferos del norte —como félidos, cánidos, ciervos, roedores y camélidos— desplazándose al sur",
+          "tags": [
+            "GABI",
+            "propiedad"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "fauna norteamericana en el GABI",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-o16iwe-127ps6w"
+        },
+        {
+          "front": "¿Qué grupos sudamericanos se mencionan como participantes del GABI hacia el norte?",
+          "back": "Perezosos, gliptodontes, armadillos y zarigüeyas.",
+          "evidence": "grupos sudamericanos —como perezosos, gliptodontes, armadillos y zarigüeyas— al norte.",
+          "tags": [
+            "GABI",
+            "propiedad"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "fauna sudamericana en el GABI",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1mx0nl2-p3o2ya"
+        },
+        {
+          "front": "¿Cómo describe la clase el ritmo del GABI?",
+          "back": "Como un proceso gradual, con dispersiones previas y sin una sola oleada instantánea.",
+          "evidence": "El intercambio fue gradual y hubo dispersiones previas; el gran pulso suele ubicarse alrededor de 2,6–2,7 millones de años. No fue un cambio instantáneo ni todos los grupos migraron en una sola oleada.",
+          "tags": [
+            "GABI",
+            "proceso"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "ritmo del GABI",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-7fdvgh-g3gmlx"
+        },
+        {
+          "front": "¿Qué significa endémico?",
+          "back": "Que una especie está restringida a una región geográfica.",
+          "evidence": "La palabra **endémico** debe usarse con cuidado: significa que una especie está restringida a una región geográfica; no todas las especies presentes en Chile son exclusivas de Chile.",
+          "tags": [
+            "biogeografía",
+            "definiciones"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "endémico",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-6xtkzg-w0itc8"
+        },
+        {
+          "front": "¿Qué significa SALMA?",
+          "back": "Significa South American Land Mammal Ages, o edades mamíferas de América del Sur.",
+          "evidence": "**SALMA** significa *South American Land Mammal Ages*, o edades mamíferas de América del Sur.",
+          "tags": [
+            "biocronología",
+            "definiciones"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "SALMA",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-1tmxprt-1pl1yzp"
+        },
+        {
+          "front": "¿Qué tipo de escala es SALMA?",
+          "back": "Es una escala biocronológica continental construida con asociaciones de mamíferos fósiles y sus rangos de aparición.",
+          "evidence": "Es una escala **biocronológica continental** construida con asociaciones de mamíferos fósiles y sus rangos de aparición.",
+          "tags": [
+            "biocronología",
+            "definiciones"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "escala SALMA",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-pxgy3n-1ui1dp5"
+        },
+        {
+          "front": "¿Con qué se calibra SALMA?",
+          "back": "Se calibra con dataciones radiométricas y otras herramientas cronológicas.",
+          "evidence": "Se calibra con dataciones radiométricas y otras herramientas cronológicas; no es una escala marina.",
+          "tags": [
+            "biocronología",
+            "relación"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "calibración de SALMA",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md"
+          ],
+          "notePart": "fc-painjq-17c91yw"
+        }
+      ],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de ice-house.",
+        "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de green-house.",
+        "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de albedo.",
+        "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de circulación termohalina.",
+        "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de realimentación climática.",
+        "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de permafrost.",
+        "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de ciclos de Milankovitch.",
+        "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de eventos Heinrich."
+      ],
+      "contextPaths": [],
+      "revision": 1795697440918
+    },
+    {
+      "path": "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md",
+      "cards": [
+        {
+          "front": "¿Qué es el estratotipo de límite en una unidad cronoestratigráfica?",
+          "back": "Es el horizonte que representa el límite de esa unidad con la unidad infrayacente.",
+          "evidence": "Después de largas discusiones, se acordó definir cada unidad cronoestratigráfica a partir de un horizonte que representa su límite con la unidad infrayacente, el estratotipo de límite.",
+          "tags": [
+            "estratigrafía",
+            "cronoestratigrafía"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "estratotipo de límite",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-a60iwo-qesvcg"
+        },
+        {
+          "front": "¿Qué debe poder comprobarse en las capas del estratotipo de límite?",
+          "back": "Debe ser posible comprobar con claridad la primera aparición del fósil guía elegido para definir el límite.",
+          "evidence": "En esas capas debe ser posible comprobar con claridad la primera aparición del fósil guía que ha sido elegido para definir el límite en cuestión.",
+          "tags": [
+            "estratigrafía",
+            "fósiles_guía"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "fósil guía",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-70nc0d-19ctsg3"
+        },
+        {
+          "front": "¿En qué consiste un GSSP?",
+          "back": "Es el Global Stratotype Section and Point, traducido como Estratotipo de Límite Global.",
+          "evidence": "Modernamente, se ha adoptado el término de Global Stratotype Section and Point o GSSP, que en castellano puede traducirse como Estratotipo de Límite Global.",
+          "tags": [
+            "estratigrafía"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "GSSP",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-2p7lyl-b7bt7r"
+        },
+        {
+          "front": "¿Qué indica el término point en un GSSP?",
+          "back": "Se refiere al punto exacto de la sección tipo donde se ubica el límite.",
+          "evidence": "El término point se refiere al punto exacto de la sección tipo donde se ubica el límite",
+          "tags": [
+            "estratigrafía"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "point en GSSP",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1uf7lba-p8vgqq"
+        },
+        {
+          "front": "¿Qué es la correlatividad global en un límite cronoestratigráfico?",
+          "back": "Es la extensión del límite establecido a todo el mundo.",
+          "evidence": "El límite así establecido se extiende luego a todo el mundo (correlatividad global), definiéndose una superficie idealmente isócrona.",
+          "tags": [
+            "estratigrafía"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "correlatividad global",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-eho9jk-12cmfho"
+        },
+        {
+          "front": "¿Qué son los estromatolitos?",
+          "back": "Son estructuras carbonáticas en forma de domo o candelabro formadas por láminas concéntricas de carbonato de calcio producidas por cianobacterias fotosintéticas.",
+          "evidence": "Los estromatolitos (Figs. 2.29, 2.32) constituyen una prueba indirecta de actividad biológica en el Arqueano. Son estructuras carbonáticas en forma de domo o candelabro formadas por láminas concéntricas de carbonato de calcio producidas por cianobacterias fotosintéticas.",
+          "tags": [
+            "arqueano",
+            "estromatolitos"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "estromatolitos",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-w2toh9-ga6lhr"
+        },
+        {
+          "front": "¿Qué prueban indirectamente los estromatolitos?",
+          "back": "Prueban actividad biológica en el Arqueano.",
+          "evidence": "Los estromatolitos (Figs. 2.29, 2.32) constituyen una prueba indirecta de actividad biológica en el Arqueano.",
+          "tags": [
+            "arqueano",
+            "estromatolitos"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "estromatolitos",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1fac9hj-i9mlnr"
+        },
+        {
+          "front": "¿Qué rasgo común caracteriza a todos los integrantes de la fauna de Ediacara?",
+          "back": "La ausencia de esqueletos mineralizados.",
+          "evidence": "La característica común de todos los integrantes de la fauna de Ediacara es la ausencia de esqueletos mineralizados",
+          "tags": [
+            "ediacara"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "fauna de Ediacara",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1agablv-b7yz21"
+        },
+        {
+          "front": "¿Qué debieron poseer los organismos de Ediacara para mantener su forma durante la fosilización?",
+          "back": "Debieron poseer paredes orgánicas suficientemente resistentes.",
+          "evidence": "si bien debieron poseer paredes orgánicas suficientemente resistentes como para mantener intacta la forma del cuerpo durante la fosilización",
+          "tags": [
+            "ediacara"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "fauna de Ediacara",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-r359vu-1xvjoxo"
+        },
+        {
+          "front": "¿Qué son los discos ediacarianos según la interpretación actual?",
+          "back": "Son marcas de fijación o adherencia de organismos del tercer grupo (petaloides) cuyo cuerpo no se ha preservado.",
+          "evidence": "Actualmente hay un consenso general de que los discos ediacarianos son las marcas de fijación o adherencia de organismos del tercer grupo (petaloides) cuyo cuerpo no se ha preservado",
+          "tags": [
+            "ediacara"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "discos ediacarianos",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-eksb8j-u6yfjx"
+        },
+        {
+          "front": "¿Qué apoya la interpretación de los discos ediacarianos como marcas de fijación?",
+          "back": "El hallazgo de múltiples especímenes tipo fronda con bases idénticas a estas marcas discoidales.",
+          "evidence": "Esta interpretación está apoyada por el hallazgo de múltiples especímenes ‘tipo fronda’ con bases idénticas a estas marcas discoidales.",
+          "tags": [
+            "ediacara"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "discos ediacarianos",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-dixmxp-7paoev"
+        },
+        {
+          "front": "¿Qué ocurre con los tapices bacterianos tras la irrupción de organismos bioturbadores de sedimento?",
+          "back": "Ya no pudieron formarse, al menos en aguas someras.",
+          "evidence": "Con la irrupción de los organismos bioturbadores de sedimento a principios del Cámbrico los tapices bacterianos ya no pudieron formarse, al menos en aguas someras.",
+          "tags": [
+            "cámbrico",
+            "bioturbación"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "tapices bacterianos",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-ihxz26-msunam"
+        },
+        {
+          "front": "¿Qué marca la transición de matgrounds a sustratos bioturbados?",
+          "back": "La diversificación rápida de los organismos de hábitos infaunales, tanto móviles como sésiles.",
+          "evidence": "También se diversificaron rápidamente los organismos de hábitos infaunales, tanto móviles como sésiles, lo que marca la transición de sustratos cubiertos de tapices microbianos (matgrounds) a sustratos bioturbados por la acción de los cavadores",
+          "tags": [
+            "cámbrico",
+            "bioturbación"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "transición a sustratos bioturbados",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-vv0b8y-iixle8"
+        },
+        {
+          "front": "¿Qué relación tiene la explosión cámbrica con la diversidad evolutiva posterior?",
+          "back": "Condujo a un incremento de la disparidad; la tendencia subsiguiente fue al aumento de la diversidad.",
+          "evidence": "Así como la explosión cámbrica condujo a un incremento de la disparidad (aparición de nuevos planes corporales) la subsiguiente tendencia de la evolución fue al aumento de la diversidad",
+          "tags": [
+            "cámbrico",
+            "ordovícico",
+            "evolución"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "disparidad y diversidad",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1sqh2oq-i19vpu"
+        },
+        {
+          "front": "¿Qué es la Radiación Ordovícica?",
+          "back": "Es el incremento exponencial de la biodiversidad durante el Ordovícico.",
+          "evidence": "Este incremento exponencial de la biodiversidad se conoce como la Radiación Ordovícica (Fig. 4.2)",
+          "tags": [
+            "ordovícico",
+            "biodiversidad"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "Radiación Ordovícica",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-zwpwgh-12g8eqz"
+        },
+        {
+          "front": "¿Qué significa GOBE?",
+          "back": "Es el acrónimo de Great Ordovician Biodiversification Event.",
+          "evidence": "En la bibliografía a menudo aparece mencionada como GOBE, acrónimo del inglés Great Ordovician Biodiversification Event.",
+          "tags": [
+            "ordovícico",
+            "biodiversidad"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "GOBE",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1twkpua-1bh3p3i"
+        },
+        {
+          "front": "¿La Radiación Ordovícica es un evento independiente de la explosión cámbrica?",
+          "back": "No; se describe como su continuación en el tiempo.",
+          "evidence": "No se trata de un evento independiente de la explosión cámbrica sino de su continuación en el tiempo.",
+          "tags": [
+            "ordovícico",
+            "cámbrico"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "Radiación Ordovícica",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-nh473j-1llcir"
+        },
+        {
+          "front": "¿Qué papel tuvieron los organismos epifaunales fijos y filtradores en el Ordovícico?",
+          "back": "Se diversificaron en el Ordovícico, como los briozoos, braquiópodos articulados, bivalvos y equinodermos.",
+          "evidence": "En el Ordovícico se diversificaron los organismos epifaunales fijos y filtradores, como los briozoos, los braquiópodos articulados, los bivalvos y los equinodermos (Fig. 4.33).",
+          "tags": [
+            "ordovícico",
+            "fauna"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "organismos epifaunales fijos y filtradores",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-fyhtpo-7e18ug"
+        },
+        {
+          "front": "¿Qué papel desempeñaron los nautiloideos en el Ordovícico?",
+          "back": "Desempeñaron el rol de predadores pelágicos.",
+          "evidence": "Otros, como los nautiloideos, desempeñaron el rol de predadores pelágicos",
+          "tags": [
+            "ordovícico",
+            "fauna"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "nautiloideos",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-fa9uly-1gaezig"
+        },
+        {
+          "front": "¿Qué hábito adoptaron los conodontes y los graptolitos en el Ordovícico?",
+          "back": "Adoptaron el hábito planctónico.",
+          "evidence": "mientras que los conodontes y los graptolitos adoptaron el hábito planctónico.",
+          "tags": [
+            "ordovícico",
+            "fauna"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "conodontes y graptolitos",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1p9eocp-ezst05"
+        },
+        {
+          "front": "¿Qué tendencia muestra la bioturbación a lo largo del Ordovícico?",
+          "back": "Aumenta su intensidad y profundidad.",
+          "evidence": "Otra tendencia bien definida a través del Ordovícico es al aumento en la intensidad y profundidad de la bioturbación",
+          "tags": [
+            "ordovícico",
+            "bioturbación"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "bioturbación",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-f8dxus-kq0uc8"
+        },
+        {
+          "front": "¿Qué revela el aumento de la bioturbación en el Ordovícico?",
+          "back": "Revela una diversificación creciente de los organismos infaunales para ocupar una porción del ecoespacio aún poco explotada.",
+          "evidence": "lo que revela una diversificación creciente de los organismos infaunales con el fin de ocupar una porción del ecoespacio aún poco explotada",
+          "tags": [
+            "ordovícico",
+            "bioturbación"
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "bioturbación y diversidad infaunal",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1fc06pb-xj0589"
+        },
+        {
+          "front": "¿Qué ocurrió en el Ordovícico con las plantas terrestres?",
+          "back": "Se produjo su radiación sobre tierra firme.",
+          "evidence": "En el Ordovícico también se produjo la radiación sobre tierra firme de las plantas terrestres o embriófitas.",
+          "tags": [
+            "ordovícico",
+            "plantas"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "plantas terrestres",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-dxehe2-msnmyc"
+        },
+        {
+          "front": "¿Qué nombre recibe el fenómeno por el cual los océanos pueden cerrarse y abrirse nuevamente?",
+          "back": "Se llama ciclo de Wilson.",
+          "evidence": "Haber comprendido que los océanos pueden cerrarse consumiéndose en las zonas de subducción y luego abrirse nuevamente por una ruptura continental es uno de los conceptos más profundos y explicativos de las ciencias geológicas. Este fenómeno recibió el nombre de ciclo de Wilson",
+          "tags": [
+            "geología"
+          ],
+          "images": [
+            {
+              "path": "compartidos/notas-y-apuntes/_zotero/7LSZGJFU/TFGM9XW5.png",
+              "side": "front"
+            }
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "ciclo de Wilson",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-cb8gix-dfpnqp"
+        },
+        {
+          "front": "¿En cuántos pulsos principales ocurrió la extinción del Ordovícico terminal?",
+          "back": "Ocurrió en dos pulsos principales.",
+          "evidence": "no fue un evento instantáneo (en términos geológicos) sino que ocurrió en dos pulsos principales",
+          "tags": [
+            "ordovícico",
+            "extinción"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "extinción ordovícica terminal",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-fmglh4-1dpj8wu"
+        },
+        {
+          "front": "¿Qué grupos fueron los más afectados en la primera fase de extinción del Ordovícico terminal?",
+          "back": "El plancton marino, incluidos graptolitos y quitinozoos, y los invertebrados bentónicos como trilobites y braquiópodos.",
+          "evidence": "Los grupos más afectados en la primera fase de extinción fueron el plancton marino (incluyendo los graptolitos y quitinozoos) y los invertebrados bentónicos como los trilobites y los braquiópodo",
+          "tags": [
+            "ordovícico",
+            "extinción"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "extinción ordovícica terminal",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1i1rkbt-e0m82x"
+        },
+        {
+          "front": "¿Qué definió la base del Sistema Silúrico?",
+          "back": "La sección de Dob’s Linn, en Escocia, coincidiendo con la primera aparición del graptolito Parakidograptus ascensus.",
+          "evidence": "La base del Sistema Silúrico fue definida en la sección de Dob’s Linn, en Escocia, y se la hizo coincidir con la primera aparición del graptolito Parakidograptus ascensus.",
+          "tags": [
+            "silúrico",
+            "estratigrafía"
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "base del Sistema Silúrico",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-6r3mtt-p0mvrb"
+        },
+        {
+          "front": "¿Qué son las variaciones orbitales de Milankovitch?",
+          "back": "Son tres componentes astronómicos: precesión, oblicuidad o inclinación del eje de rotación y excentricidad de la órbita alrededor del Sol.",
+          "evidence": "Las variaciones orbitales tienen tres componentes, la precesión, la oblicuidad o inclinación del eje de rotación y la excentricidad de la órbita alrededor del Sol.",
+          "tags": [
+            "clima",
+            "milankovitch"
+          ],
+          "images": [
+            {
+              "path": "compartidos/notas-y-apuntes/_zotero/7LSZGJFU/IRKAHVLG.png",
+              "side": "front"
+            }
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "ciclos de Milankovitch",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-lsghvl-42ryx"
+        },
+        {
+          "front": "¿En qué consiste la precesión?",
+          "back": "En un bamboleo del eje terrestre al modo de un trompo que describe un círculo completo.",
+          "evidence": "La precesión puede ser visualizada como un bamboleo del eje terrestre al modo de un trompo que describe un círculo completo al cabo de un período de 26 ka (Fig. 9.52).",
+          "tags": [
+            "clima",
+            "milankovitch"
+          ],
+          "images": [
+            {
+              "path": "compartidos/notas-y-apuntes/_zotero/7LSZGJFU/IRKAHVLG.png",
+              "side": "front"
+            }
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "precesión",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-167118r-1t9wyr9"
+        },
+        {
+          "front": "¿Qué efecto tiene la precesión sobre la insolación?",
+          "back": "Puede aumentar o disminuir la insolación según la posición que ocupe la Tierra en su órbita elíptica.",
+          "evidence": "Sus efectos son aumentar o disminuir la insolación de acuerdo a la posición que ocupe la Tierra en su órbita elíptica.",
+          "tags": [
+            "clima",
+            "milankovitch"
+          ],
+          "images": [
+            {
+              "path": "compartidos/notas-y-apuntes/_zotero/7LSZGJFU/IRKAHVLG.png",
+              "side": "back"
+            }
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "precesión e insolación",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-2uigax-1q5bbjr"
+        },
+        {
+          "front": "¿En qué consiste la oblicuidad del eje terrestre?",
+          "back": "Es la inclinación del eje de rotación de la Tierra.",
+          "evidence": "la oblicuidad o inclinación del eje de rotación",
+          "tags": [
+            "clima",
+            "milankovitch"
+          ],
+          "images": [
+            {
+              "path": "compartidos/notas-y-apuntes/_zotero/7LSZGJFU/IRKAHVLG.png",
+              "side": "front"
+            }
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "oblicuidad",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-kvrawa-1ttcx02"
+        },
+        {
+          "front": "¿Qué efecto tiene la oblicuidad sobre las estaciones?",
+          "back": "Al incrementarse, se intensifican las estaciones a altas latitudes.",
+          "evidence": "Al incrementarse la oblicuidad del eje terrestre se intensifican las estaciones a altas latitudes",
+          "tags": [
+            "clima",
+            "milankovitch"
+          ],
+          "images": [
+            {
+              "path": "compartidos/notas-y-apuntes/_zotero/7LSZGJFU/IRKAHVLG.png",
+              "side": "back"
+            }
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "oblicuidad y estaciones",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1yggwtp-vt6oxr"
+        },
+        {
+          "front": "¿En qué consiste la excentricidad de la órbita terrestre?",
+          "back": "En las variaciones de la órbita alrededor del Sol, desde casi circular hasta elíptica.",
+          "evidence": "La excentricidad se refiere a las variaciones de la órbita terrestre alrededor del Sol, desde casi circular hasta elíptica",
+          "tags": [
+            "clima",
+            "milankovitch"
+          ],
+          "images": [
+            {
+              "path": "compartidos/notas-y-apuntes/_zotero/7LSZGJFU/IRKAHVLG.png",
+              "side": "front"
+            }
+          ],
+          "origin": "source",
+          "kind": "definition",
+          "concept": "excentricidad",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-oluprc-nsix9o"
+        },
+        {
+          "front": "¿Qué efecto tiene la excentricidad sobre la insolación?",
+          "back": "Tiene efecto sobre la insolación.",
+          "evidence": "y tiene efecto sobre la insolación.",
+          "tags": [
+            "clima",
+            "milankovitch"
+          ],
+          "images": [
+            {
+              "path": "compartidos/notas-y-apuntes/_zotero/7LSZGJFU/IRKAHVLG.png",
+              "side": "back"
+            }
+          ],
+          "origin": "source",
+          "kind": "relation",
+          "concept": "excentricidad e insolación",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1uey2oz-15ke1ar"
+        },
+        {
+          "front": "¿Qué caracteriza a los eventos Heinrich según el texto?",
+          "back": "La acumulación anormalmente grande de sedimentos transportados por hielos flotantes en el fondo del Océano Atlántico.",
+          "evidence": "durante el último período glacial hubo al menos seis episodios caracterizados por una acumulación anormalmente grande de sedimentos transportados por hielos flotantes en el fondo del Océano Atlántico",
+          "tags": [
+            "clima",
+            "heinrich"
+          ],
+          "origin": "source",
+          "kind": "property",
+          "concept": "eventos Heinrich",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1xa8x8m-bwbbkq"
+        },
+        {
+          "front": "¿Qué sucede al derretirse grandes volúmenes de hielo según el texto?",
+          "back": "Disminuye la salinidad, se debilita la corriente del Golfo y avanza el agua fría del Ártico.",
+          "evidence": "El derretimiento de grandes volúmenes de hielo debió haber tenido efectos en la circulación marina, pues al disminuir la salinidad debilitó la corriente del Golfo, lo que permitió un avance de las aguas frías del Ártico.",
+          "tags": [
+            "clima",
+            "circulación_marina"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "derretimiento de hielo y circulación marina",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-ltdkwv-pero3v"
+        },
+        {
+          "front": "¿Qué ocurre cuando mermó el aporte de hielo al mar, según el texto?",
+          "back": "La salinidad volvió a valores normales, se reanudó la circulación termohalina y se intensificó la corriente cálida del Golfo.",
+          "evidence": "Al mermar el aporte de hielo al mar, la salinidad volvía a sus valores normales, se reanudaba la circulación termohalina y se intensificaba la corriente cálida del Golfo.",
+          "tags": [
+            "clima",
+            "circulación_marina"
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "circulación termohalina",
+          "sourcePaths": [
+            "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md"
+          ],
+          "notePart": "fc-1dzrtc3-1o4hcl1"
+        }
+      ],
+      "gaps": [
+        "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md · No aparecen definiciones explícitas de Ice-house, Green-house, Grandes Provincias Ígneas (LIP), Albedo, Circulación termohalina, Realimentación climática ni Permafrost en la nota principal.",
+        "compartidos/notas-y-apuntes/Benedetto 2018 comprimido-notas.md · Falta una explicación directa de qué es el ciclo de Wilson más allá de su nombre y la idea general de cierre y apertura oceánica."
+      ],
+      "contextPaths": [],
+      "revision": 1795697499379
+    }
+  ]
+}

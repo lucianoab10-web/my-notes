@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "id": "deck-1795393443848-18lsyb",
+  "title": "Ambientes_sedimentarios",
+  "sourcePath": "pretrash zone/Ambientes_sedimentarios.md",
+  "createdAt": 1795393443848,
+  "updatedAt": 1795393443848,
+  "cards": [
+    {
+      "front": "¿Qué es un ambiente fluvial?",
+      "back": "Es un ambiente continental y deposicional donde los ríos transportan y depositan sedimentos.",
+      "evidence": "Este ambiente continental y deposicional",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_fluvial"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "ambiente fluvial",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-1l2dhoh-11r3xrh",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué papel cumplen los ríos en el ambiente fluvial?",
+      "back": "Mueven principalmente los sedimentos hacia el mar y los lagos.",
+      "evidence": "Los ríos son los que mueven, principalmente, los sedimentos hacia el mar y los lagos.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_fluvial"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "transporte fluvial",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-mlm2ft-13jaffn",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Por qué el ambiente fluvial puede formar unidades litológicas distintas?",
+      "back": "Porque el río transporta sedimentos por tracción, rodamiento o saltación.",
+      "evidence": "Estos son transportados por tracción, rodamiento o saltación, generando diferentes unidades litológicas.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_fluvial"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "transporte de sedimentos fluviales",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-1cych93-4onorz",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el depósito de canal en el ambiente fluvial?",
+      "back": "Es el depósito que se encuentra en la parte más profunda del canal y es discontinuo y lenticular.",
+      "evidence": "el cual se encuentra en la parte más profunda del canal, siendo discontinua y lenticular.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_fluvial"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "depósito de canal",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-w6ygg6-1n8bsse",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué caracteriza a los depósitos de llanura de inundación?",
+      "back": "Están en las zonas más alejadas del cauce y están formados por sedimentos finos transportados por suspensión, como limos y arcillas.",
+      "evidence": "Estos se encuentran en las zonas más alejadas del cauce, y están formados por los sedimentos más finos que han sido transportados por suspensión, como limos y arcillas.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_fluvial"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "depósitos de llanura de inundación",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-yfipm8-tfbowi",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un ambiente lacustre?",
+      "back": "Es un sistema sedimentario continental que se desarrolla en los lagos.",
+      "evidence": "Sistema sedimentario continental que se desarrollan en los lagos.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_lacustre"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "ambiente lacustre",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-v2s9zy-1kx6ayi",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué tipos de sedimentos se acumulan en el ambiente lacustre?",
+      "back": "En las orillas se acumulan gravas y arenas, mientras que en lo profundo se acumulan limos y arcillas.",
+      "evidence": "Sedimentos: gravas y arenas en las orillas, mientras que en lo profundo se acumulan limos y arcillas.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_lacustre"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "sedimentación lacustre",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-zenqu2-1f5p3zw",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo se reconoce un depósito lacustre?",
+      "back": "Observando las características de los sedimentos y los fósiles presentes.",
+      "evidence": "El reconocimiento de los depósitos lacustres se basa en observar las características de los sedimentos y los fósiles presentes.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_lacustre"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "reconocimiento de depósitos lacustres",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-1joj6t1-fabprx",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué organismos pueden ayudar a diferenciar depósitos lacustres de marinos?",
+      "back": "Restos de peces, gasterópodos y bivalvos de agua dulce.",
+      "evidence": "Pueden encontrarse restos de peces, gasterópodos y bivalvos de agua dulce.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_lacustre"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "fósiles lacustres",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-16hgzco-14g2yio",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un ambiente eólico?",
+      "back": "Es un ambiente en el que el viento actúa como agente morfológico y erosivo, movilizando sedimentos sueltos, especialmente arena, en la superficie.",
+      "evidence": "Los ambientes eólicos son aquellos en los que el viento actúa como agente morfológico y erosivo, movilizando sedimentos sueltos (especialmente arena) en la superficie.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_eólico"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "ambiente eólico",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-srpue6-74qoem",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué consiste la deflación en el ambiente eólico?",
+      "back": "Consiste en la eliminación del material más fino, dejando un suelo más firme compuesto por rocas pesadas.",
+      "evidence": "la deflación, que consiste en la eliminación del material más fino dejando un suelo más firme compuesto por rocas pesadas (reg o hamada)",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_eólico"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "deflación",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-j0h3yx-29csvh",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué consiste la abrasión en el ambiente eólico?",
+      "back": "Es el desgaste de la superficie rocosa por el choque constante de granos de arena transportados a poca altura del suelo.",
+      "evidence": "la abrasión (corrosión), que es el desgaste de la superficie rocosa por el choque constante de los granos de arena transportados a poca altura del suelo.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_eólico"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "abrasión eólica",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-1kxd1yf-g15up",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la saltación en el transporte eólico?",
+      "back": "Es el desplazamiento de los granos de arena cerca del suelo.",
+      "evidence": "mientras que los granos de arena se desplazan mediante saltación y rodadura cerca del suelo",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_eólico"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "saltación eólica",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-1aell5n-ecqj47",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un delta?",
+      "back": "Es un ambiente sedimentario de transición que ocurre en la desembocadura de los sistemas fluviales, donde se encuentran con otros cuerpos de agua como un mar o un lago.",
+      "evidence": "Un delta es un ambiente sedimentario de transición que ocurre en la desembocadura de los sistemas fluviales, en el punto donde se encuentra con otros cuerpos de agua, como un mar, o un lago.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_deltaico"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "delta",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-9m3u39-1sexfwr",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué consiste la formación de un ambiente deltaico?",
+      "back": "El río pierde velocidad al llegar a un cuerpo de agua estancado o con poca corriente, los sedimentos se precipitan y se acumulan, y con el tiempo el cauce principal se bloquea y se divide en canales distributarios.",
+      "evidence": "Al llegar a un cuerpo de agua estancado o con poca corriente, como un mar o un lago, el río pierde velocidad de forma abrupta. Esta desaceleración provoca que los sedimentos se precipiten y acumulen, formando barras y bancos de arena. Con el paso del tiempo, esta acumulación bloquea el cauce principal y obliga al río a dividirse en canales distributarios",
+      "tags": [
+        "ambientes_sedimentarios",
+        "ambiente_deltaico"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "formación deltaica",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-1rul09n-dhga01",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una llanura mareal?",
+      "back": "Es un ambiente costero plano que queda cubierto por agua durante la marea alta y expuesto al aire durante la marea baja.",
+      "evidence": "La llanura mareal es un ambiente costero plano que queda cubierto por agua durante la marea alta y expuesto al aire durante la marea baja",
+      "tags": [
+        "ambientes_sedimentarios",
+        "llanura_mareal"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "llanura mareal",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-h2o58x-1lpb1gx",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué procesos sedimentarios ocurren en la playa?",
+      "back": "Ocurren erosión por oleaje, transporte por olas y corrientes, y sedimentación por acumulación de arena.",
+      "evidence": "En las playas ocurren tres procesos: erosión que remueve los sedimentos por el oleaje, trasporte cuando las olas y corrientes desplazan material y sedimentación por acumulación de arena.",
+      "tags": [
+        "ambientes_sedimentarios",
+        "playa"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "procesos en playa",
+      "sourcePaths": [
+        "pretrash zone/Ambientes_sedimentarios.md"
+      ],
+      "id": "fc-deayy7-18psyeb",
+      "state": {
+        "due": 1795393443848,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    }
+  ],
+  "gaps": [
+    "Definición básica de ambiente sedimentario de transición",
+    "Definición básica de plataforma continental y llanura abisal como ambientes sedimentarios",
+    "Definición básica de ambiente glacial y de sus depósitos principales"
+  ],
+  "contextPaths": []
+}

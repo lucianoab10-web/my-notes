@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "deck-1795545011344-6k58ld",
+  "title": "contenido faltante myc",
+  "sourcePath": "pretrash zone/contenido faltante myc.md",
+  "createdAt": 1795545011344,
+  "updatedAt": 1795545011344,
+  "cards": [
+    {
+      "front": "¿Qué son los elementos siderófilos?",
+      "back": "Son elementos con alta afinidad por el hierro metálico y los enlaces metálicos, por lo que se concentran principalmente en el núcleo terrestre.",
+      "evidence": "Alta afinidad por el hierro metálico y enlaces metálicos; se concentran principalmente en el núcleo terrestre y son muy escasos en la corteza.",
+      "tags": [
+        "geoquímica",
+        "Goldschmidt"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "siderófilos",
+      "sourcePaths": [
+        "pretrash zone/contenido faltante myc.md"
+      ],
+      "id": "fc-19bimkr-3m1lbl",
+      "state": {
+        "due": 1795545011344,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué son los elementos litófilos?",
+      "back": "Son elementos con alta afinidad por el oxígeno, que forman enlaces predominantemente iónicos y se concentran en la corteza y el manto formando silicatos, óxidos, carbonatos y haluros.",
+      "evidence": "Alta afinidad por el oxígeno, formando enlaces predominantemente iónicos; se concentran en la corteza y el manto formando silicatos, óxidos, carbonatos y haluros.",
+      "tags": [
+        "geoquímica",
+        "Goldschmidt"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "litófilos",
+      "sourcePaths": [
+        "pretrash zone/contenido faltante myc.md"
+      ],
+      "id": "fc-13svve9-1a297pn",
+      "state": {
+        "due": 1795545011344,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué son los elementos atmófilos?",
+      "back": "Son elementos volátiles que permanecen en estado gaseoso o líquido en condiciones superficiales y se concentran en la atmósfera y la hidrósfera.",
+      "evidence": "Elementos volátiles que permanecen en estado gaseoso o líquido en condiciones superficiales, concentrándose en la atmósfera y la hidrósfera.",
+      "tags": [
+        "geoquímica",
+        "Goldschmidt"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "atmófilos",
+      "sourcePaths": [
+        "pretrash zone/contenido faltante myc.md"
+      ],
+      "id": "fc-e5p3dx-1ihhew9",
+      "state": {
+        "due": 1795545011344,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    }
+  ],
+  "gaps": [],
+  "contextPaths": []
+}

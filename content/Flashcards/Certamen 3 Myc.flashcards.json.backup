@@ -1,0 +1,1006 @@
+{
+  "schemaVersion": 1,
+  "id": "deck-1795482581152-33zaft",
+  "title": "Certamen 3 Myc",
+  "sourcePath": "pretrash zone/Certamen 3 Myc.md",
+  "createdAt": 1795482581152,
+  "updatedAt": 1795482581152,
+  "cards": [
+    {
+      "front": "¿Qué significa que un enlace o interacción sea iónico en la tabla?",
+      "back": "Que es electrostático.",
+      "evidence": "| Iónico (electrostático) |",
+      "tags": [
+        "enlace_químico",
+        "iónico"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "enlace iónico",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md"
+      ],
+      "notePart": "fc-edqd47-r7bzfr",
+      "id": "fc-edqd47-r7bzfr:compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué significa que un enlace sea covalente en la tabla?",
+      "back": "Que implica compartición de electrones.",
+      "evidence": "| Covalente (compartición de electrones) |",
+      "tags": [
+        "enlace_químico",
+        "covalente"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "enlace covalente",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md"
+      ],
+      "notePart": "fc-15uxfg2-1hvlns6",
+      "id": "fc-15uxfg2-1hvlns6:compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué significa que van der Waals aparezca como residual en la tabla?",
+      "back": "Que se trata de una interacción residual.",
+      "evidence": "| van der Waals (residual) |",
+      "tags": [
+        "enlace_químico",
+        "van_der_Waals"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "enlace van der Waals",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md"
+      ],
+      "notePart": "fc-ghkp86-435y1a",
+      "id": "fc-ghkp86-435y1a:compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo se describe la intensidad del enlace iónico en la tabla?",
+      "back": "Fuerte.",
+      "evidence": "| Intensidad del enlace | Fuerte |",
+      "tags": [
+        "enlace_iónico",
+        "propiedades"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "intensidad del enlace iónico",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md"
+      ],
+      "notePart": "fc-1hx8k4d-hhs1zv",
+      "id": "fc-1hx8k4d-hhs1zv:compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo se comportan eléctricamente los materiales iónicos en estado sólido?",
+      "back": "Son malos conductores.",
+      "evidence": "| Eléctrica | Malos conductores en estado sólido; en estado de fusión y disolución, conducción por transporte iónico |",
+      "tags": [
+        "iónico",
+        "conductividad_eléctrica"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "conductividad eléctrica del sólido iónico",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md"
+      ],
+      "notePart": "fc-1om2r0s-33m558",
+      "id": "fc-1om2r0s-33m558:compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Cómo se comportan eléctricamente los materiales iónicos en fusión y disolución?",
+      "back": "Conducen por transporte iónico.",
+      "evidence": "| Eléctrica | Malos conductores en estado sólido; en estado de fusión y disolución, conducción por transporte iónico |",
+      "tags": [
+        "iónico",
+        "conductividad_eléctrica"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "conductividad eléctrica del material iónico fundido o disuelto",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md"
+      ],
+      "notePart": "fc-15wbc8u-1om7lss",
+      "id": "fc-15wbc8u-1om7lss:compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué dice la tabla sobre la estructura de los materiales iónicos?",
+      "back": "Que no es direccional y presenta estructuras de alta coordinación y simetría.",
+      "evidence": "| Estructura | No direccional; estructuras de alta coordinación y simetría |",
+      "tags": [
+        "iónico",
+        "estructura_cristalina"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "estructura del material iónico",
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md"
+      ],
+      "notePart": "fc-9jkguj-188rhcj",
+      "id": "fc-9jkguj-188rhcj:compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la simetría en este tema de cristalografía?",
+      "back": "Es una propiedad que hace que los objetos parezcan indistinguibles después de haber sido sometidos a una transformación en el espacio.",
+      "evidence": "Symmetry is a property that makes objects appear indistinguishable after they have been subjected to transformation in space.",
+      "tags": [
+        "simetría",
+        "cristalografía"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "simetría",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-br63bv-140kbxh",
+      "id": "fc-br63bv-140kbxh:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué son las operaciones de simetría?",
+      "back": "Son las transformaciones en el espacio que producen la simetría.",
+      "evidence": "These transformations are symmetry operations, which are performed by symmetry operators or elements.",
+      "tags": [
+        "simetría",
+        "operaciones"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "operación de simetría",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-xkg88n-be641",
+      "id": "fc-xkg88n-be641:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una operación de rotación en tres dimensiones?",
+      "back": "Consiste en girar 360°/n alrededor de un eje de simetría o eje de rotación.",
+      "evidence": "Rotation is a symmetry operation consisting of a 360°/n rotation around a symmetry axis or rotation axis (which is its corresponding symmetry element).",
+      "tags": [
+        "simetría",
+        "rotación",
+        "3D"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "rotación en tres dimensiones",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-1wk0wul-13tyn9j",
+      "id": "fc-1wk0wul-13tyn9j:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el orden de un eje de rotación?",
+      "back": "Es el valor n del eje; puede ser 1, 2, 3, 4 o 6.",
+      "evidence": "The order of that axis is n, which can be 1, 2, 3, 4, and 6",
+      "tags": [
+        "simetría",
+        "eje_de_rotación"
+      ],
+      "origin": "source",
+      "kind": "property",
+      "concept": "orden del eje de rotación",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-1pbde4q-sutwe8",
+      "id": "fc-1pbde4q-sutwe8:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una operación de rotación en dos dimensiones?",
+      "back": "Consiste en girar 360°/n alrededor de un punto de simetría o punto de rotación.",
+      "evidence": "Rotation in the plane is a symmetry operation that consists of a 360°/n rotation around a symmetry point or rotation point (which is its corresponding symmetry element).",
+      "tags": [
+        "simetría",
+        "rotación",
+        "2D"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "rotación en dos dimensiones",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-eq93e9-8l9bcf",
+      "id": "fc-eq93e9-8l9bcf:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la rotación-inversión?",
+      "back": "Es una operación que combina una rotación de 360°/n y una inversión alrededor de un eje de inversión.",
+      "evidence": "Rotation-inversion is a symmetry operation that consists of a 360o/n rotation and an inversion around a symmetry element called the inversion axis of rotation.",
+      "tags": [
+        "simetría",
+        "rotación-inversión"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "rotación-inversión",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-rshd08-gvtsqi",
+      "id": "fc-rshd08-gvtsqi:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la inversión en simetría?",
+      "back": "Es la operación que transforma un objeto con coordenadas x, y, z en otro con coordenadas −x, −y, −z a través del centro de simetría.",
+      "evidence": "The operation that makes an object with initial x, y, z coordinates be transformed by the center of symmetry into another with −x, −y, −z coordinates is called inversion",
+      "tags": [
+        "simetría",
+        "inversión"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "inversión",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-6keep0-1linsu6",
+      "id": "fc-6keep0-1linsu6:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la reflexión en simetría?",
+      "back": "Es la operación que hace que un motivo u objeto que está en un lado del elemento de simetría aparezca en el otro lado del mismo elemento y a la misma distancia.",
+      "evidence": "Reflection is the operation of symmetry that makes any motif or object that appears on one side of the element of symmetry, called a reflection plane, appear on the other side of the same element and at the same distance.",
+      "tags": [
+        "simetría",
+        "reflexión"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "reflexión",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/BTSKQSZC/DL67DEQX.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-h62331-1xobhu9",
+      "id": "fc-h62331-1xobhu9:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el gliding en tres dimensiones?",
+      "back": "Es una operación que combina reflexión y traslación; el operador es el plano de deslizamiento, la traslación debe estar contenida en ese plano y la distancia recorrida es la mitad de la traslación unitaria en esa dirección.",
+      "evidence": "Gliding is a symmetrical operation consisting of a reflection and a translation.  The symmetry operator is the glide plane. The translation must be contained in the gliding plane. The travel distance must be half the unit translation in that direction",
+      "tags": [
+        "simetría",
+        "gliding",
+        "3D"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "gliding en tres dimensiones",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-1i2y26m-n4e1ay",
+      "id": "fc-1i2y26m-n4e1ay:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el gliding en dos dimensiones?",
+      "back": "Es una operación que combina reflexión y traslación; el operador es la recta de deslizamiento, la traslación debe estar contenida en esa recta y su longitud es la mitad del período de traslación en ese eje.",
+      "evidence": "Gliding is a symmetrical operation consisting of a reflection and a translation.  The symmetry operator is the glide line. The translation must be contained in the glide line. Its length is half the period of the translation along this axis. It is symbolized as g",
+      "tags": [
+        "simetría",
+        "gliding",
+        "2D"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "gliding en dos dimensiones",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-2hl51t-1om8jgd",
+      "id": "fc-2hl51t-1om8jgd:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la rotación-traslación?",
+      "back": "Es una operación que combina una rotación de orden 2, 3, 4 o 6 con una traslación constante a lo largo del eje de rotación.",
+      "evidence": "Rotation-translation is the operation involving rotation of order 2, 3, 4 or 6 and constant translation along the axis of rotation.",
+      "tags": [
+        "simetría",
+        "rotación-traslación"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "rotación-traslación",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/BTSKQSZC/RAM5QIYZ.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-l5mvde-xj2qck",
+      "id": "fc-l5mvde-xj2qck:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué elemento de simetría corresponde a la reflexión?",
+      "back": "El elemento de simetría es el plano de reflexión.",
+      "evidence": "called a reflection plane",
+      "tags": [
+        "simetría",
+        "elemento_de_simetría",
+        "reflexión"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "plano de reflexión",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/BTSKQSZC/DL67DEQX.png",
+          "side": "front"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md"
+      ],
+      "notePart": "fc-1wlumzw-10av170",
+      "id": "fc-1wlumzw-10av170:compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el isoestructuralismo o isotipismo en mineralogía?",
+      "back": "Es cuando dos sustancias pertenecen al mismo tipo estructural: sus centros atómicos ocupan posiciones geométricamente similares, aunque cambien el tamaño de los átomos o las dimensiones absolutas de la estructura.",
+      "evidence": "Estas dos sustancias son isoestructurales o isotípicas y pertenecen al mismo tipo estructural. Ocasionalmente el término isomorfismo se utiliza en lugar de isoestructuralismo. De todos los cristales en los cuales los centros de los átomos constituyentes ocupan geométricamente posiciones similares, con independencia del tamaño de los átomos o de las dimensiones absolutas de la estructura, se dice que pertenecen al mismo tipo estructural.",
+      "tags": [
+        "isoestructuralismo",
+        "isotipismo",
+        "estructura_cristalina"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Isoestructuralismo",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-curoxm-1enpeg6",
+      "id": "fc-curoxm-1enpeg6:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el polimorfismo?",
+      "back": "Es la capacidad de una sustancia química específica para cristalizar en más de un tipo de estructura, en función de cambios de temperatura, presión o ambos.",
+      "evidence": "La habilidad de una sustancia química específica para cristalizar en más de un tipo de estructura (en función de los cambios de temperatura, presión o ambos) se denomina polimorfismo.",
+      "tags": [
+        "polimorfismo",
+        "estructura_cristalina"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Polimorfismo",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/JIUZZF5P/TU7JKXL8.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-ptbejr-18s1m1",
+      "id": "fc-ptbejr-18s1m1:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué tipos principales de mecanismos se distinguen en un cambio de una forma polimorfa a otra?",
+      "back": "Se distinguen tres mecanismos principales: reconstructivo, desplazamiento y orden-desorden.",
+      "evidence": "En el cambio de una forma polimorfa de una sustancia a otra se distinguen tres tipos principales de mecanismos. Estos son: reconstructivo, desplazamiento y orden-desorden",
+      "tags": [
+        "polimorfismo",
+        "transformación"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Mecanismos de transformación polimorfa",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/JIUZZF5P/3Q8MTK4T.png",
+          "side": "front"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-1wyz4g5-l0fzm9",
+      "id": "fc-1wyz4g5-l0fzm9:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué caracteriza a una transformación orden-desorden?",
+      "back": "Es un tipo de polimorfismo que se presenta generalmente en aleaciones metálicas, pero también en minerales, y en el que el orden perfecto solo se presenta en el cero absoluto.",
+      "evidence": "Existe otro tipo de polimorfismo llamado transformación orden-desorden. Generalmente se presenta en las aleaciones metálicas, pero también se presenta en los minerales. Para apreciar esta transformación, debe tenerse en cuenta que el orden perfecto se presenta sólo en el cero absoluto (0 kelvin, equivalente a –273,15 °C).",
+      "tags": [
+        "polimorfismo",
+        "orden-desorden"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Transformación orden-desorden",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-1odki6-139ju1i",
+      "id": "fc-1odki6-139ju1i:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el politipismo?",
+      "back": "Es una variedad especial de polimorfismo que ocurre cuando dos polimorfos difieren solo en el apilamiento de láminas o capas idénticas de dos dimensiones.",
+      "evidence": "Una variedad especial de polimorfismo, llamada politipismo, tiene lugar cuando dos polimorfos difieren sólo en el apilamiento de láminas o capas idénticas de dos dimensiones.",
+      "tags": [
+        "politipismo",
+        "polimorfismo"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Politipismo",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-15yfoja-1weyjai",
+      "id": "fc-15yfoja-1weyjai:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es el pseudomorfismo?",
+      "back": "Es la existencia de un mineral con la forma cristalina externa de otra especie mineral.",
+      "evidence": "La existencia de un mineral con la forma cristalina externa de otra especie mineral se denomina pseudomorfismo.",
+      "tags": [
+        "pseudomorfismo",
+        "forma_cristalina"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Pseudomorfismo",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-1ms6yg5-56teef",
+      "id": "fc-1ms6yg5-56teef:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una pseudomorfosis?",
+      "back": "Es la alteración de un cristal en la que cambian su estructura interna o su composición química, pero la forma externa se conserva.",
+      "evidence": "Si el cristal de un mineral dado se altera de forma que la estructura interna o la composición química cambien, pero la forma externa prevalezca, se dice que se ha formado una pseudomorfosis (del griego “falsa forma”).",
+      "tags": [
+        "pseudomorfismo",
+        "alteración"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Pseudomorfosis",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-hvvbjn-kuxsif",
+      "id": "fc-hvvbjn-kuxsif:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una macla?",
+      "back": "Es un crecimiento entrelazado, simétrico y racional de dos o más cristales, controlado cristalográficamente.",
+      "evidence": "En ciertas condiciones, dos o más cristales pueden dar lugar a un crecimiento entrelazado, simétrico y racional. Este intercrecimiento controlado cristalográficamente constituye una macla.",
+      "tags": [
+        "macla",
+        "cristalografía"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Macla",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-17z73au-tccqni",
+      "id": "fc-17z73au-tccqni:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es la ley de macla?",
+      "back": "Es la operación de macla en la que los elementos de macla, como el plano de macla o el eje de macla, son paralelos a elementos de la red.",
+      "evidence": "La operación de macla se denomina ley de macla, en la cual los elementos de macla (plano de macla, eje de macla) son paralelos a los elementos de la red (red-fila).",
+      "tags": [
+        "macla",
+        "ley_de_macla"
+      ],
+      "origin": "source",
+      "kind": "relation",
+      "concept": "Ley de macla",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-1evdopw-ai8d2u",
+      "id": "fc-1evdopw-ai8d2u:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una macla de crecimiento?",
+      "back": "Es una macla que se forma durante el crecimiento del cristal por un emplazamiento de átomos o iones en la parte exterior del cristal, de modo que se interrumpe la distribución regular de la estructura original.",
+      "evidence": "Las maclas de crecimiento son el resultado de un emplazamiento de átomos o iones (o grupos de átomos o iones) sobre la parte exterior de un cristal en crecimiento de tal forma que la distribución regular de la estructura del cristal original (y por tanto, su red) se ve interrumpida.",
+      "tags": [
+        "macla",
+        "crecimiento"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Macla de crecimiento",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-u2vzgb-nx9vqr",
+      "id": "fc-u2vzgb-nx9vqr:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una macla de transformación?",
+      "back": "Es una macla que aparece después de formada la sustancia cristalina; es un maclado secundario que puede ocurrir al enfriarse un cristal y adoptar otra simetría estable.",
+      "evidence": "Las maclas de transformación se presentan en los cristales después de su formación y representan un maclado secundario. Puede tener lugar cuando una sustancia cristalina formada a una temperatura relativamente alta se enfría, con lo cual adopta una estructura de simetría distinta de la estable a temperaturas superiores.",
+      "tags": [
+        "macla",
+        "transformación"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Macla de transformación",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/JIUZZF5P/Z6IBWKHE.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-4tyy2q-1v5eqfk",
+      "id": "fc-4tyy2q-1v5eqfk:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una macla de deslizamiento o deformación?",
+      "back": "Es una macla secundaria que se forma cuando una sustancia cristalina se deforma por aplicación de una tensión mecánica.",
+      "evidence": "La macla de deslizamiento (o deformación) tiene lugar cuando una sustancia cristalina se deforma por aplicación de una tensión mecánica. Es otro tipo de macla secundaria.",
+      "tags": [
+        "macla",
+        "deformación"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Macla de deslizamiento",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/JIUZZF5P/58MK2ZKU.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-1xe4twk-1lwtt0o",
+      "id": "fc-1xe4twk-1lwtt0o:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es un defecto Frenkel?",
+      "back": "Es un defecto puntual en el que un catión o anión deja su posición estructural normal y ocupa una posición intersticial.",
+      "evidence": "Un defecto Frenkel representa la ausencia de un catión (o anión) de su propia posición estructural y una falsa localización de este mismo catión (o anión) en una posición intersticial.",
+      "tags": [
+        "defectos_puntuales",
+        "Frenkel"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Defecto Frenkel",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/JIUZZF5P/WAFRXMRI.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-flg683-otk72r",
+      "id": "fc-flg683-otk72r:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una solución sólida en mineralogía?",
+      "back": "Es una estructura mineral en la que posiciones atómicas específicas están ocupadas en proporciones variables por dos o más elementos o grupos químicos diferentes.",
+      "evidence": "Una definición concisa de solución sólida es la siguiente: una solución sólida es una estructura mineral en la cual las posiciones atómicas específicas están ocupadas en proporciones variables por dos o más diferentes elementos (o grupos) químicos.",
+      "tags": [
+        "solución_sólida",
+        "sustitución_iónica"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Solución sólida",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-87d7pb-1kci3xt",
+      "id": "fc-87d7pb-1kci3xt:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿En qué consiste la sustitución iónica o solución sólida entre minerales?",
+      "back": "Consiste en la sustitución, en una determinada estructura, de un ion o grupo iónico por otro ion o grupo iónico.",
+      "evidence": "La variación en la composición es el resultado de la sustitución en una determinada estructura de un ion o grupo iónico por otro ion o grupo iónico. Este tipo de relación se denomina sustitución iónica o solución sólida y se presenta entre los minerales que son isoestructurales",
+      "tags": [
+        "solución_sólida",
+        "sustitución_iónica"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Sustitución iónica",
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-15ul9ys-zv8wuc",
+      "id": "fc-15ul9ys-zv8wuc:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una sustitución iónica acoplada?",
+      "back": "Es una sustitución en la que, para mantener la neutralidad eléctrica, la sustitución de un ion por otro se acompaña de otra sustitución adicional.",
+      "evidence": "Si las cargas no son iguales, como en el caso del Al3+ sustituyendo al Si4+, deben tener lugar otras sustituciones adicionales para mantener la neutralidad electrostática",
+      "tags": [
+        "solución_sólida",
+        "sustitución_acoplada"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "Sustitución iónica acoplada",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/JIUZZF5P/CSQH9D5A.png",
+          "side": "front"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-16bctb7-1nqzjtf",
+      "id": "fc-16bctb7-1nqzjtf:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué es una solución sólida intersticial?",
+      "back": "Es una solución sólida en la que átomos o iones se localizan en los huecos estructurales del cristal.",
+      "evidence": "Entre los átomos o iones o grupos iónicos de un cristal existen intersticios que normalmente se consideran como huecos. Cuando los átomos o iones se localizan en estos huecos estructurales se dice que existe una solución sólida intersticial o una sustitución intersticial.",
+      "tags": [
+        "solución_sólida",
+        "intersticial"
+      ],
+      "origin": "source",
+      "kind": "definition",
+      "concept": "Solución sólida intersticial",
+      "images": [
+        {
+          "path": "compartidos/notas-y-apuntes/_zotero/JIUZZF5P/NLSJRT82.png",
+          "side": "front"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md"
+      ],
+      "notePart": "fc-c4cy5z-1u73fzt",
+      "id": "fc-c4cy5z-1u73fzt:compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "state": {
+        "due": 1795482581152,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    }
+  ],
+  "gaps": [
+    "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md · Definición básica de enlace iónico, covalente, metálico y van der Waals, más allá de sus rasgos tabulados.",
+    "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md · Explicación básica de qué significan 'transporte iónico' y 'transporte electrónico'.",
+    "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md · Definición de 'disolventes polares', 'ácidos', 'álcalis' y 'disolventes orgánicos' en relación con la solubilidad.",
+    "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md · Faltan definiciones y mecanismos básicos de cristales, postulado reticular/estructural/energético, alteración, imperfecciones cristalinas, defectos puntual",
+    "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md · Simetría en medio cristalino 2D y 3D",
+    "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md · Elementos en el Universo y en la Tierra",
+    "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md · Distribución de minerales escasos en la Tierra",
+    "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md · Clasificación de Goldschmidt",
+    "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md · Enlaces en la estructura cristalina",
+    "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md · Postulado reticular, estructural y energético",
+    "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md · Cambios físicos-químicos (alteración) en términos generales",
+    "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md · Defectos bidimensionales distintos de las maclas y el politipismo",
+    "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md · Defectos tridimensionales (inclusiones)"
+  ],
+  "contextPaths": [],
+  "motherRevisions": [
+    {
+      "path": "compartidos/second-brain/markdowns/Tabla_4_11_enlaces_quimicos.md",
+      "revision": 1795482445576
+    },
+    {
+      "path": "compartidos/notas-y-apuntes/Crystallography_ Introduction to the Study of Minerals -- Celia Marcos -- Springer Textbooks in Eart-notas 2(1).md",
+      "revision": 1795482457210
+    },
+    {
+      "path": "compartidos/notas-y-apuntes/MANUAL DE MINERALOGÍA 4ED_ VOLUMEN 1 -- Cornelis Klein; Cornelius S_ Jr Hurlburt -- None -- Reverte;-notas.md",
+      "revision": 1795482495158
+    }
+  ]
+}
