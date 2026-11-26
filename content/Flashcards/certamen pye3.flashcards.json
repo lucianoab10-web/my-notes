@@ -4,7 +4,7 @@
   "title": "certamen pye3",
   "sourcePath": "pretrash zone/certamen pye3.md",
   "createdAt": 1795697682022,
-  "updatedAt": 1795697682022,
+  "updatedAt": 1795713037342,
   "cards": [
     {
       "front": "¿Qué es un escenario climático ice-house?",
@@ -699,6 +699,38 @@
       "id": "fc-lzrp55-12nvu9:compartidos/second-brain/markdowns/Permafrost.md",
       "state": {
         "due": 1795697682022,
+        "intervalDays": 0,
+        "repetitions": 0,
+        "ease": 2.5,
+        "lapses": 0,
+        "lastReviewed": 0
+      }
+    },
+    {
+      "front": "¿Qué propone la figura para explicar el inicio del Younger Dryas?",
+      "back": "Que el ingreso brusco de agua dulce desde el lago Agassiz habría cambiado los patrones de circulación oceánica del Atlántico Norte.",
+      "evidence": "![[Pasted image 20261126133903.png]]",
+      "tags": [
+        "Younger_Dryas",
+        "lago_Agassiz",
+        "circulación_oceánica"
+      ],
+      "origin": "source",
+      "kind": "process",
+      "concept": "hipótesis de inicio del Younger Dryas",
+      "images": [
+        {
+          "path": "compartidos/second-brain/imagenes/Pasted image 20261126133903.png",
+          "side": "back"
+        }
+      ],
+      "sourcePaths": [
+        "compartidos/second-brain/markdowns/Younger Dryas.md"
+      ],
+      "notePart": "fc-1ey6hhd-1xvt77z",
+      "id": "fc-1ey6hhd-1xvt77z:compartidos/second-brain/markdowns/Younger Dryas.md",
+      "state": {
+        "due": 1795713037334,
         "intervalDays": 0,
         "repetitions": 0,
         "ease": 2.5,
@@ -2652,6 +2684,12 @@
     "compartidos/second-brain/markdowns/Circulación termohalina.md · Definición básica de la circulación termohalina como circulación oceánica a gran escala y su relación con la densidad del agua.",
     "compartidos/second-brain/markdowns/Ciclos de Milankovitch.md · No se obtuvieron tarjetas con una cita verificable de esta nota.",
     "compartidos/second-brain/markdowns/Eventos Heinrich.md · No se obtuvieron tarjetas con una cita verificable de esta nota.",
+    "compartidos/second-brain/markdowns/Younger Dryas.md · Definición básica de la circulación termohalina",
+    "compartidos/second-brain/markdowns/Younger Dryas.md · Definición básica de realimentación climática",
+    "compartidos/second-brain/markdowns/Glaciación Würm.md · No hay una definición explicada de la glaciación más allá de su nombre y su correlación con otras glaciaciones.",
+    "compartidos/second-brain/markdowns/Beringia.md · No se obtuvieron tarjetas con una cita verificable de esta nota.",
+    "compartidos/second-brain/markdowns/Doggerland.md · La nota no define Doggerland ni desarrolla sus rasgos; solo menciona términos jurásicos y biozonas.",
+    "compartidos/second-brain/markdowns/Meltwater pulse.md · Definición básica de meltwater pulse y su proceso asociado.",
     "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de ice-house.",
     "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de green-house.",
     "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md · No aparece una definición explícita de albedo.",
@@ -2700,6 +2738,26 @@
     {
       "path": "compartidos/second-brain/markdowns/Eventos Heinrich.md",
       "revision": 1795697378702
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Younger Dryas.md",
+      "revision": 1795712903491
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Glaciación Würm.md",
+      "revision": 1795712910549
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Beringia.md",
+      "revision": 1795712916821
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Doggerland.md",
+      "revision": 1795712922625
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Meltwater pulse.md",
+      "revision": 1795712927790
     },
     {
       "path": "compartidos/second-brain/markdowns/Apuntes_extinciones_masivas_y_radiacion_de_mamiferos.md",

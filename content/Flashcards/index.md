@@ -6,6 +6,7 @@ title: "Flashcards"
 
 ## Notas
 
+- [certamen pye3.flashcards](Flashcards/certamen%20pye3.flashcards.md)
 - [contenido faltante myc.flashcards](Flashcards/contenido%20faltante%20myc.flashcards.md)
 - [Tabla_4_11_enlaces_quimicos.flashcards](Flashcards/Tabla_4_11_enlaces_quimicos.flashcards.md)
 
@@ -24,6 +25,7 @@ title: "Flashcards"
 - [Ambientes_sedimentarios.anki.tsv](Flashcards/Exportaciones/Ambientes_sedimentarios.anki.tsv)
 - [Certamen 3 Myc.apkg](Flashcards/Exportaciones/Certamen%203%20Myc.apkg)
 - [certamen pye3.apkg](Flashcards/Exportaciones/certamen%20pye3.apkg)
+- [certamen pye3-2.apkg](Flashcards/Exportaciones/certamen%20pye3-2.apkg)
 - [contenido faltante myc.anki.tsv](Flashcards/Exportaciones/contenido%20faltante%20myc.anki.tsv)
 - [Contenidos y Preguntas precertamen FDG3.anki.tsv](Flashcards/Exportaciones/Contenidos%20y%20Preguntas%20precertamen%20FDG3.anki.tsv)
 - [Tabla_4_11_enlaces_quimicos.flashcards.anki.tsv](Flashcards/Exportaciones/Tabla_4_11_enlaces_quimicos.flashcards.anki.tsv)

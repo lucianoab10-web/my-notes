@@ -3,7 +3,7 @@
 > Generado automaticamente desde Zotero
 > Coleccion: GEOLOGIA
 
-<!-- zotero-annotations 7LSZGJFU 1E2C1C0A4CA75CD98BF3BFF6BF90F68AE3B6DBD3D40EA8D0400A2A4832006977 -->
+<!-- zotero-annotations 7LSZGJFU 78B07F714441A0D4DF8CDB97ECE197E1013AD60F7951DB31E79B677FA89F351A -->
 ## Página 36
 
 [Rojo]
@@ -204,6 +204,12 @@
 
 > Como vimos en § 5.3, alrededor del límite Ordovícico/Silúrico se depositaron las diamictitas de origen glacial de la Formación Cancañiri, las que alcanzan espesores de más de 1500 m
 
+## Página 352
+
+[Amarillo]
+
+> A mediados del siglo 19 el paleontólogo alemán Albert Oppel las estudió en detalle y reconoció 33 horizontes, cada uno de ellos caracterizado por determinadas especies, lo que dio origen al concepto de zona  paleontológica o biozona. Además, Oppel tomó de la  nomenclatura inglesa los términos Lias, Dogger y Malm para denominar al Jurásico Inferior, Medio y Superior, respectivamente. Estos términos ya no figuran en las cartas globales más modernas, aunque están tan arraigados que todavía se los suele utilizar para nominar las tres series jurásicas.
+
 ## Página 353
 
 [Amarillo]
@@ -222,6 +228,16 @@
 
 > 8.4 LA RADIACIÓN DE LAS ANGIOSPERMAS Y EL APOGEO DE LOS REPTILES EN LOS CONTINENTES
 
+## Página 449
+
+[Amarillo]
+
+> La intensidad de esta circulación oceánica ha variado con el tiempo. Dado que el océano y la atmósfera son sistemas acoplados, un cambio en las corrientes oceánicas puede causar cambios climáticos a escala de miles de años (Cronin, 1999). ¿Qué ocurriría, por ejemplo, si la circulación termohalina se debilita o se desactiva? Uno de los casos más estudiados es el de la oscilación fría Younger Dryas acaecida entre los 13 ka y 11,5 ka (ver § 9.21)
+
+[Amarillo]
+
+![[assets/vault/compartidos/notas-y-apuntes/_zotero/7LSZGJFU/NAR8TMWL.png]]
+
 ## Página 451
 
 [Amarillo]
@@ -231,6 +247,34 @@
 [Amarillo]
 
 ![[assets/vault/compartidos/notas-y-apuntes/_zotero/7LSZGJFU/IRKAHVLG.png]]
+
+## Página 452
+
+[Amarillo]
+
+> El Pleistoceno se caracterizó por su inestabilidad climática. Las épocas glaciales fueron sucedidas, a veces
+
+## Página 453
+
+[Amarillo]
+
+> en rápida transición, por épocas interglaciales en las que el clima fue más templado y se produjo un deshielo generalizado. En los últimos 1,6 Ma se registraron más de 50 ciclos glaciales/interglaciales de diversa magnitud (Fig. 9.57). Actualmente, nos encontramos en el estadio interglacial que siguió al último gran englazamiento. Durante las glaciaciones del Pleistoceno, en el Hemisferio Norte se formaron los extensos mantos de hielo
+
+[Amarillo]
+
+> Lauréntico y Escandinavo (o Fenoscándico) (Fig. 9.55), mientras que en el Hemisferio Sur se expandieron los hielos antárticos (aunque no tanto como en el norte) y se cubrió de hielo parte de la Patagonia austral. En las regiones templadas y cálidas hubo glaciaciones de montaña, como en los Andes Venezolanos, donde hay evidencias de valles glaciales y depósitos morrénicos hasta los 2600 m sobre el nivel del mar (Glaciación Mérida) y, en promedio, el nivel de nieves perpetuas descendió cerca de 1000 metros durante la última glaciación. Se calcula que hace alrededor de 18.000 años los hielos cubrieron cerca de un tercio de las áreas continentales del planeta y que el 40% de las mismas tenía los suelos congelados en forma permanente (permafrost)
+
+[Amarillo]
+
+> La última glaciación sobrevino luego del interglacial denominado Eemiano. Se la conoce como Glaciación Würm en Europa continental y Glaciación Davensiana en las Islas Británicas. Ambas se correlacionan con la glaciación Wisconsin de América del Norte. Los primeros indicios de enfriamiento datan de 115 ka, pero la glaciación propiamente dicha comenzó hacia los 75 ka y alcanzó su fase más severa entre los 30 ka y los 20 ka. El clímax de la glaciación, denominado Último Máximo Glacial, se alcanzó entre los 20-26 ka, cuando la temperatura media global llegó a estar 15°C debajo de la actual.
+
+[Amarillo]
+
+![[assets/vault/compartidos/notas-y-apuntes/_zotero/7LSZGJFU/4UYIJA7X.png]]
+
+[Amarillo]
+
+![[assets/vault/compartidos/notas-y-apuntes/_zotero/7LSZGJFU/WL2KB6US.png]]
 
 ## Página 454
 
@@ -253,4 +297,42 @@
 [Amarillo]
 
 ![[assets/vault/compartidos/notas-y-apuntes/_zotero/7LSZGJFU/2M467NDU.png]]
+
+## Página 455
+
+[Amarillo]
+
+> 3) El retiro de los glaciares produjo, además de una topografía erosiva característica (rocas aborregadas, valles en U), diversos tipos de acumulaciones de sedimentos glacigénicos. Uno de ellos, las morrenas frontales, actuaron en muchos casos como diques de grandes lagos de deshielo, un rasgo típico del paisaje posglacial.
+
+## Página 457
+
+[Amarillo]
+
+> El Último Máximo Glacial está comprendido dentro de este ciclo. Hacia fines de la glaciación, en tiempos posiblemente equivalentes al Younger Dryas europeo, el clima fue relativamente árido y ventoso.
+
+## Página 463
+
+[Amarillo]
+
+> La última fase de expansión del Homo sapiens fue hacia América. Se especula que el nivel extremadamente bajo del Último Máximo Glacial fue lo que permitió el ingreso del Homo sapiens desde Asia. El Estrecho de Bering tiene actualmente una profundidad promedio cercana a los 50 metros y se estima que durante el descenso glacioeustático debió quedar emergida una franja de tierra de varias decenas de kilómetros de anchura – el territorio denominado Beringia – uniendo Asia con Alaska a través del Ártico (Acot, 2005)
+
+[Amarillo]
+
+> El lapso posglacial en el que nos encontramos actualmente es referido al Holoceno, la última serie de la escala global. Del punto de vista climático, el Holoceno se inicia al término de la oscilación fría Younger Dryas (ver más adelante), la que da paso a un clima más benigno conocido como ‘Preboreal’
+
+## Página 464
+
+[Amarillo]
+
+> A partir de allí, el clima se enfrió paulatinamente hasta que, hacia los 13 ka, entró de lleno en una nueva fase fría conocida como Younger Dryas durante la cual la temperatura llegó a estar hasta 15°C por debajo de la media actual de acuerdo a los datos de isótopos de oxígeno medidos en testigos de hielo extraídos en Groenlandia
+
+[Amarillo]
+
+> Si bien el Younger Dryas fue considerado, al principio, como un fenómeno climático confinado a Europa, las evidencias posteriores indicaron que tuvo alcance global aunque, al parecer, en el Hemisferio Sur fue menos intenso que en el Norte y hubo un desfase respecto del momento de su inicio (en Antártida habría comenzado ~1000 años antes)
+
+## Página 465
+
+[Amarillo]
+
+> Respecto de las causas que desencadenaron este enfriamiento, ya se comentó la hipótesis de un cambio en los patrones de circulación oceánica del Atlántico Norte por el brusco ingreso de agua dulce proveniente del enorme lago Agassiz (§ 9.17)
 <!-- /zotero-annotations -->

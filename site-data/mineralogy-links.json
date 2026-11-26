@@ -757,6 +757,28 @@
       "anchors": {}
     },
     {
+      "source": "Beringia.md",
+      "url": "https://lucianoab10-web.github.io/mineralogy-wiki/Beringia/",
+      "keys": [
+        "Beringia",
+        "Beringia.md",
+        "beringia",
+        "compartidos/second-brain/markdowns/Beringia",
+        "compartidos/second-brain/markdowns/Beringia.md",
+        "compartidos/second-brain/markdowns/beringia",
+        "markdowns/Beringia",
+        "markdowns/Beringia.md",
+        "markdowns/beringia",
+        "second-brain/markdowns/Beringia",
+        "second-brain/markdowns/Beringia.md",
+        "second-brain/markdowns/beringia"
+      ],
+      "redirects": [
+        "beringia"
+      ],
+      "anchors": {}
+    },
+    {
       "source": "Biota de Ediacara.md",
       "url": "https://lucianoab10-web.github.io/mineralogy-wiki/Biota%20de%20Ediacara/",
       "keys": [
@@ -2494,6 +2516,28 @@
       "anchors": {}
     },
     {
+      "source": "Doggerland.md",
+      "url": "https://lucianoab10-web.github.io/mineralogy-wiki/Doggerland/",
+      "keys": [
+        "Doggerland",
+        "Doggerland.md",
+        "compartidos/second-brain/markdowns/Doggerland",
+        "compartidos/second-brain/markdowns/Doggerland.md",
+        "compartidos/second-brain/markdowns/doggerland",
+        "doggerland",
+        "markdowns/Doggerland",
+        "markdowns/Doggerland.md",
+        "markdowns/doggerland",
+        "second-brain/markdowns/Doggerland",
+        "second-brain/markdowns/Doggerland.md",
+        "second-brain/markdowns/doggerland"
+      ],
+      "redirects": [
+        "doggerland"
+      ],
+      "anchors": {}
+    },
+    {
       "source": "Dolomita.md",
       "url": "https://lucianoab10-web.github.io/mineralogy-wiki/Dolomita/",
       "keys": [
@@ -3592,6 +3636,28 @@
       }
     },
     {
+      "source": "Glaciación Würm.md",
+      "url": "https://lucianoab10-web.github.io/mineralogy-wiki/Glaciaci%C3%B3n%20W%C3%BCrm/",
+      "keys": [
+        "Glaciación Würm",
+        "Glaciación Würm.md",
+        "compartidos/second-brain/markdowns/Glaciación Würm",
+        "compartidos/second-brain/markdowns/Glaciación Würm.md",
+        "compartidos/second-brain/markdowns/glaciación-würm",
+        "glaciación-würm",
+        "markdowns/Glaciación Würm",
+        "markdowns/Glaciación Würm.md",
+        "markdowns/glaciación-würm",
+        "second-brain/markdowns/Glaciación Würm",
+        "second-brain/markdowns/Glaciación Würm.md",
+        "second-brain/markdowns/glaciación-würm"
+      ],
+      "redirects": [
+        "glaciación-würm"
+      ],
+      "anchors": {}
+    },
+    {
       "source": "Glaucófano.md",
       "url": "https://lucianoab10-web.github.io/mineralogy-wiki/Glauc%C3%B3fano/",
       "keys": [
@@ -4678,6 +4744,28 @@
       ],
       "redirects": [
         "medios-de-depósito"
+      ],
+      "anchors": {}
+    },
+    {
+      "source": "Meltwater pulse.md",
+      "url": "https://lucianoab10-web.github.io/mineralogy-wiki/Meltwater%20pulse/",
+      "keys": [
+        "Meltwater pulse",
+        "Meltwater pulse.md",
+        "compartidos/second-brain/markdowns/Meltwater pulse",
+        "compartidos/second-brain/markdowns/Meltwater pulse.md",
+        "compartidos/second-brain/markdowns/meltwater-pulse",
+        "markdowns/Meltwater pulse",
+        "markdowns/Meltwater pulse.md",
+        "markdowns/meltwater-pulse",
+        "meltwater-pulse",
+        "second-brain/markdowns/Meltwater pulse",
+        "second-brain/markdowns/Meltwater pulse.md",
+        "second-brain/markdowns/meltwater-pulse"
+      ],
+      "redirects": [
+        "meltwater-pulse"
       ],
       "anchors": {}
     },
@@ -8008,6 +8096,28 @@
       ],
       "redirects": [
         "yeso"
+      ],
+      "anchors": {}
+    },
+    {
+      "source": "Younger Dryas.md",
+      "url": "https://lucianoab10-web.github.io/mineralogy-wiki/Younger%20Dryas/",
+      "keys": [
+        "Younger Dryas",
+        "Younger Dryas.md",
+        "compartidos/second-brain/markdowns/Younger Dryas",
+        "compartidos/second-brain/markdowns/Younger Dryas.md",
+        "compartidos/second-brain/markdowns/younger-dryas",
+        "markdowns/Younger Dryas",
+        "markdowns/Younger Dryas.md",
+        "markdowns/younger-dryas",
+        "second-brain/markdowns/Younger Dryas",
+        "second-brain/markdowns/Younger Dryas.md",
+        "second-brain/markdowns/younger-dryas",
+        "younger-dryas"
+      ],
+      "redirects": [
+        "younger-dryas"
       ],
       "anchors": {}
     },

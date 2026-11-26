@@ -9,7 +9,7 @@
 param(
     [switch]$NoPause,
     [string]$QuartzRepoDir = 'C:\Users\Luciano\Documents\my-notes-quartz',
-    [string]$VaultPath = 'C:\Users\Luciano\iCloudDrive\iCloud~md~obsidian\my-notes',
+    [string]$VaultPath = 'C:\Users\Luciano\Obsidian\my-notes',
     [string]$RclonePath = 'C:\Users\Luciano\Tools\rclone\rclone.exe',
     [string]$RemotePath = 'gdrive:compartidos-varios',
     [string[]]$AdditionalFolders = @('pretrash zone', 'Synthesis', 'Reviews', 'Flashcards'),

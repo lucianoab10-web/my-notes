@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "motherPath": "pretrash zone/certamen pye3.md",
-  "version": 1795697499379,
+  "version": 1795712927790,
   "notes": [
     {
       "path": "compartidos/second-brain/markdowns/Ice-house.md",
@@ -1811,6 +1811,76 @@
       ],
       "contextPaths": [],
       "revision": 1795697499379
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Younger Dryas.md",
+      "cards": [
+        {
+          "front": "¿Qué propone la figura para explicar el inicio del Younger Dryas?",
+          "back": "Que el ingreso brusco de agua dulce desde el lago Agassiz habría cambiado los patrones de circulación oceánica del Atlántico Norte.",
+          "evidence": "![[Pasted image 20261126133903.png]]",
+          "tags": [
+            "Younger_Dryas",
+            "lago_Agassiz",
+            "circulación_oceánica"
+          ],
+          "images": [
+            {
+              "path": "compartidos/second-brain/imagenes/Pasted image 20261126133903.png",
+              "side": "back"
+            }
+          ],
+          "origin": "source",
+          "kind": "process",
+          "concept": "hipótesis de inicio del Younger Dryas",
+          "sourcePaths": [
+            "compartidos/second-brain/markdowns/Younger Dryas.md"
+          ],
+          "notePart": "fc-1ey6hhd-1xvt77z"
+        }
+      ],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Younger Dryas.md · Definición básica de la circulación termohalina",
+        "compartidos/second-brain/markdowns/Younger Dryas.md · Definición básica de realimentación climática"
+      ],
+      "contextPaths": [],
+      "revision": 1795712903491
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Glaciación Würm.md",
+      "cards": [],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Glaciación Würm.md · No hay una definición explicada de la glaciación más allá de su nombre y su correlación con otras glaciaciones."
+      ],
+      "contextPaths": [],
+      "revision": 1795712910549
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Beringia.md",
+      "cards": [],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Beringia.md · No se obtuvieron tarjetas con una cita verificable de esta nota."
+      ],
+      "contextPaths": [],
+      "revision": 1795712916821
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Doggerland.md",
+      "cards": [],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Doggerland.md · La nota no define Doggerland ni desarrolla sus rasgos; solo menciona términos jurásicos y biozonas."
+      ],
+      "contextPaths": [],
+      "revision": 1795712922625
+    },
+    {
+      "path": "compartidos/second-brain/markdowns/Meltwater pulse.md",
+      "cards": [],
+      "gaps": [
+        "compartidos/second-brain/markdowns/Meltwater pulse.md · Definición básica de meltwater pulse y su proceso asociado."
+      ],
+      "contextPaths": [],
+      "revision": 1795712927790
     }
   ]
 }

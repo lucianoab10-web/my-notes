@@ -12,6 +12,7 @@ title: "pretrash zone"
 - [Certamen 3 Myc](pretrash%20zone/Certamen%203%20Myc.md)
 - [certamen 3 pyelab](pretrash%20zone/certamen%203%20pyelab.md)
 - [certamen pye3](pretrash%20zone/certamen%20pye3.md)
+- [certamen_pye3_flashcards_younger_dryas_y_afines](pretrash%20zone/certamen_pye3_flashcards_younger_dryas_y_afines.md)
 - [contenido faltante myc](pretrash%20zone/contenido%20faltante%20myc.md)
 - [Contenidos y Preguntas precertamen FDG3](pretrash%20zone/Contenidos%20y%20Preguntas%20precertamen%20FDG3.md)
 - [Depositos minerales en zona de subducción](pretrash%20zone/Depositos%20minerales%20en%20zona%20de%20subducci%C3%B3n.md)

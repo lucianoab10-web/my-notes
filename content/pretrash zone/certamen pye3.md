@@ -24,6 +24,11 @@ Conceptos:
 [[Permafrost]]
 [[Ciclos de Milankovitch]]
 [[Eventos Heinrich]]
+[[Younger Dryas]]
+[[Glaciación Würm]]
+[[Beringia]]
+[[Doggerland]]
+[[Meltwater pulse]]
 Clases:
 [[Apuntes_extinciones_masivas_y_radiacion_de_mamiferos]]
 apuntes:
@@ -31,3 +36,5 @@ apuntes:
 ### Contexto
 
 Son materiales de estudio universitario para el certamen PYE3. Los apuntes tratan las extinciones P–T y K–Pg, el vulcanismo de grandes provincias ígneas, los cambios de CO₂ y SO₂, el calentamiento y enfriamiento, el albedo, la química y circulación oceánicas, y las consecuencias ecológicas. La lista también incluye conceptos de paleoclima que quizá no se desarrollan en el Markdown; distingue claramente el contenido de los apuntes del material complementario.
+
+[[compartidos/second-brain/imagenes/Carta cronoestratigráfica internacional en español.png]]
