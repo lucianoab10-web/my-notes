@@ -1,4 +1,4 @@
-﻿# ============================================================================
+# ============================================================================
 # Publicación de notas para Quartz 5 (Versión Inmune a errores de copiado)
 # ============================================================================
 # Uso manual:  .\publish-notes-visible.ps1            (queda abierta hasta que presiones Enter)
@@ -201,6 +201,23 @@ foreach ($archivoDrive in($listaDrive)) {
 if ($pdfCount -eq 0) { throw "No se encontró ningún PDF en '$RemotePath'. Revisa rclone."; }
 Write-Host "   Encontrados $pdfCount PDF(s), incluyendo subcarpetas." -ForegroundColor Gray;
 
+# Mapa exacto de todas las copias de Drive. Las rutas ambiguas se excluyen.
+$driveUrlByPath = @{};
+$ambiguousDrivePaths = @{};
+foreach ($archivoDrive in $listaDrive) {
+    if (-not $archivoDrive.ID) { continue; }
+    $drivePath = [string]$archivoDrive.Path;
+    if ([string]::IsNullOrWhiteSpace($drivePath)) { $drivePath = [string]$archivoDrive.Name; }
+    $drivePath = $drivePath.Replace('\', '/').TrimStart('/');
+    if ([string]::IsNullOrWhiteSpace($drivePath)) { continue; }
+    $driveUrl = "https://drive.google.com/file/d/$($archivoDrive.ID)/view";
+    if ($driveUrlByPath.ContainsKey($drivePath) -and $driveUrlByPath[$drivePath] -ne $driveUrl) {
+        $ambiguousDrivePaths[$drivePath] = $true;
+        $driveUrlByPath.Remove($drivePath);
+    } elseif (-not $ambiguousDrivePaths.ContainsKey($drivePath)) {
+        $driveUrlByPath[$drivePath] = $driveUrl;
+    }
+}
 Write-Host '2. Limpiando directorio content antiguo...' -ForegroundColor Cyan;
 $resolvedContent = [System.IO.Path]::GetFullPath($quartzContentDir);
 if ($resolvedContent -ne [System.IO.Path]::GetFullPath((Join-Path $quartzRepoDir 'content')) -or -not $resolvedContent.StartsWith($quartzRepoDir.TrimEnd('\','/') + [System.IO.Path]::DirectorySeparatorChar, [System.StringComparison]::OrdinalIgnoreCase)) { throw 'La limpieza debe permanecer dentro de content del repositorio Quartz.'; }
@@ -275,6 +292,7 @@ if (Test-Path -LiteralPath $notasPath) {
 foreach ($folderName in $AdditionalFolders) {
     $indexContent += "`n## $folderName`n- [[$folderName/index|Ver $folderName]]`n";
 }
+$indexContent += "`n## Copias en Google Drive`n- [[Archivos en Drive|Abrir lista de archivos publicados con copia en Drive]]`n";
 [System.IO.File]::WriteAllText((Join-Path -Path $quartzContentDir -ChildPath 'index.md'), $indexContent, [System.Text.UTF8Encoding]::new($false));
 
 Write-Host '5. Convirtiendo enlaces PDF a Google Drive...' -ForegroundColor Cyan;
@@ -504,6 +522,78 @@ if ($enlacesResueltos -eq 0 -and $totalReferencias -ge 5) {
     throw "Ninguna de las $totalReferencias referencias a PDF coincidio con los $pdfCount PDF de Drive. Probablemente falla la lectura de la lista de Drive; no se publica para no romper los enlaces del sitio.";
 }
 
+Write-Host '   Generando lista de copias de los archivos publicados en Drive...' -ForegroundColor Cyan;
+$drivePageLines = New-Object System.Collections.Generic.List[string];
+[void]$drivePageLines.Add('---');
+[void]$drivePageLines.Add('title: "Archivos en Drive"');
+[void]$drivePageLines.Add('---');
+[void]$drivePageLines.Add('');
+[void]$drivePageLines.Add('# Copias de archivos publicados en Google Drive');
+[void]$drivePageLines.Add('');
+[void]$drivePageLines.Add('Solo se incluyen páginas y archivos que ya aparecen enlazados en Quartz.');
+[void]$drivePageLines.Add('');
+[void]$drivePageLines.Add('## Copias de las páginas publicadas');
+[void]$drivePageLines.Add('');
+[void]$drivePageLines.Add('| Página en Quartz | Copia en Drive |');
+[void]$drivePageLines.Add('|---|---|');
+$driveNoteLinks = 0;
+$driveNoteMissing = 0;
+$vaultPrefix = $VaultPath.TrimEnd('\','/') + [System.IO.Path]::DirectorySeparatorChar;
+foreach ($contentPath in @($sourceNoteByContent.Keys | Sort-Object)) {
+    $sourceNote = [System.IO.Path]::GetFullPath([string]$sourceNoteByContent[$contentPath]);
+    if (-not $sourceNote.StartsWith($vaultPrefix, [System.StringComparison]::OrdinalIgnoreCase)) { continue; }
+    $vaultRelative = $sourceNote.Substring($VaultPath.Length).TrimStart('\','/').Replace('\','/');
+    $remoteCandidates = New-Object System.Collections.Generic.List[string];
+    if ($vaultRelative.StartsWith('compartidos/', [System.StringComparison]::OrdinalIgnoreCase)) {
+        $sharedRelative = $vaultRelative.Substring('compartidos/'.Length);
+        [void]$remoteCandidates.Add($sharedRelative);
+        if ($sharedRelative.StartsWith('clases/clases-pasadas/', [System.StringComparison]::OrdinalIgnoreCase)) {
+            [void]$remoteCandidates.Add('clases-pasadas/' + $sharedRelative.Substring('clases/clases-pasadas/'.Length));
+        }
+    } else {
+        [void]$remoteCandidates.Add($AdditionalRemoteFolder + '/' + $vaultRelative);
+        [void]$remoteCandidates.Add($vaultRelative);
+    }
+    $remoteCandidate = $null;
+    foreach ($candidate in $remoteCandidates) {
+        if (-not $ambiguousDrivePaths.ContainsKey($candidate) -and $driveUrlByPath.ContainsKey($candidate)) { $remoteCandidate = $candidate; break; }
+    }
+    if (-not $remoteCandidate) {
+        $driveNoteMissing++;
+        continue;
+    }
+    $publishedPath = $contentPath.Substring($quartzContentDir.Length).TrimStart('\','/').Replace('\','/');
+    $safeLabel = $publishedPath.Replace('|','\|').Replace('[','\[').Replace(']','\]');
+    $encodedPath = @($publishedPath.Split('/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/';
+    $publishedLink = '[' + $safeLabel + '](' + $encodedPath + ')';
+    [void]$drivePageLines.Add('| ' + $publishedLink + ' | [Abrir copia en Drive](' + $driveUrlByPath[$remoteCandidate] + ') |');
+    $driveNoteLinks++;
+}
+[void]$drivePageLines.Add('');
+[void]$drivePageLines.Add('## Archivos de Drive enlazados desde Quartz');
+[void]$drivePageLines.Add('');
+[void]$drivePageLines.Add('| Archivo | Enlace directo |');
+[void]$drivePageLines.Add('|---|---|');
+$driveLinksByUrl = @{};
+$driveLinkPattern = '\[(?<label>[^\]\r\n]+)\]\((?<url>https://drive\.google\.com/[^)\s]+)\)';
+foreach ($publishedMarkdown in @(Get-ChildItem -LiteralPath $quartzContentDir -Filter '*.md' -File -Recurse)) {
+    $publishedText = [System.IO.File]::ReadAllText($publishedMarkdown.FullName, [System.Text.Encoding]::UTF8);
+    foreach ($driveMatch in [regex]::Matches($publishedText, $driveLinkPattern)) {
+        $url = $driveMatch.Groups['url'].Value;
+        $label = $driveMatch.Groups['label'].Value.Trim();
+        $label = [regex]::Replace($label, '(?i)\s*↗?\s*Abrir(?: PDF)? en Drive\s*', '').Trim();
+        if ([string]::IsNullOrWhiteSpace($label)) { $label = 'Archivo en Google Drive'; }
+        if (-not $driveLinksByUrl.ContainsKey($url)) { $driveLinksByUrl[$url] = $label; }
+    }
+}
+foreach ($url in @($driveLinksByUrl.Keys | Sort-Object)) {
+    $safeLabel = ([string]$driveLinksByUrl[$url]).Replace('|','\|').Replace('[','\[').Replace(']','\]');
+    [void]$drivePageLines.Add('| ' + $safeLabel + ' | [Abrir en Drive](' + $url + ') |');
+}
+$drivePagePath = Join-Path $quartzContentDir 'Archivos en Drive.md';
+[System.IO.File]::WriteAllText($drivePagePath, ($drivePageLines -join "`n") + "`n", [System.Text.UTF8Encoding]::new($false));
+Write-Host "   $driveNoteLinks copia(s) de páginas y $($driveLinksByUrl.Count) archivo(s) enlazado(s) listados en Drive." -ForegroundColor Gray;
+if ($driveNoteMissing -gt 0) { Write-Host "   $driveNoteMissing página(s) publicada(s) no tienen una copia de Drive con ruta exacta; se omitieron." -ForegroundColor Yellow; }
 Write-Host '6. Ajustando configuración de Quartz / Explorer...' -ForegroundColor Cyan;
 $configText = [System.IO.File]::ReadAllText($quartzConfigPath, [System.Text.Encoding]::UTF8);
 $configNewline = if ($configText.Contains("`r`n")) { "`r`n" } else { "`n" };
